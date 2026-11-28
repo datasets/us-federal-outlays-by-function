@@ -1,0 +1,1745 @@
+fiscal_year,period,function_code,function,superfunction,outlays_million_usd,share_of_total_pct,status,source
+1940,FY,050,National Defense,National defense,1660,17.53,actual,omb-hist-fy2027
+1940,FY,150,International Affairs,Other functions,51,0.54,actual,omb-hist-fy2027
+1940,FY,270,Energy,Physical resources,88,0.93,actual,omb-hist-fy2027
+1940,FY,300,Natural Resources and Environment,Physical resources,997,10.53,actual,omb-hist-fy2027
+1940,FY,350,Agriculture,Other functions,369,3.9,actual,omb-hist-fy2027
+1940,FY,370,Commerce and Housing Credit,Physical resources,550,5.81,actual,omb-hist-fy2027
+1940,FY,400,Transportation,Physical resources,392,4.14,actual,omb-hist-fy2027
+1940,FY,450,Community and Regional Development,Physical resources,285,3.01,actual,omb-hist-fy2027
+1940,FY,500,"Education, Training, Employment, and Social Services",Human resources,1972,20.83,actual,omb-hist-fy2027
+1940,FY,550,Health,Human resources,55,0.58,actual,omb-hist-fy2027
+1940,FY,600,Income Security,Human resources,1514,15.99,actual,omb-hist-fy2027
+1940,FY,650,Social Security,Human resources,28,0.3,actual,omb-hist-fy2027
+1940,FY,700,Veterans Benefits and Services,Human resources,570,6.02,actual,omb-hist-fy2027
+1940,FY,750,Administration of Justice,Other functions,81,0.86,actual,omb-hist-fy2027
+1940,FY,800,General Government,Other functions,274,2.89,actual,omb-hist-fy2027
+1940,FY,900,Net Interest,Net interest,899,9.5,actual,omb-hist-fy2027
+1940,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-317,-3.35,actual,omb-hist-fy2027
+1941,FY,050,National Defense,National defense,6435,47.13,actual,omb-hist-fy2027
+1941,FY,150,International Affairs,Other functions,145,1.06,actual,omb-hist-fy2027
+1941,FY,270,Energy,Physical resources,91,0.67,actual,omb-hist-fy2027
+1941,FY,300,Natural Resources and Environment,Physical resources,817,5.98,actual,omb-hist-fy2027
+1941,FY,350,Agriculture,Other functions,339,2.48,actual,omb-hist-fy2027
+1941,FY,370,Commerce and Housing Credit,Physical resources,398,2.92,actual,omb-hist-fy2027
+1941,FY,400,Transportation,Physical resources,353,2.59,actual,omb-hist-fy2027
+1941,FY,450,Community and Regional Development,Physical resources,123,0.9,actual,omb-hist-fy2027
+1941,FY,500,"Education, Training, Employment, and Social Services",Human resources,1592,11.66,actual,omb-hist-fy2027
+1941,FY,550,Health,Human resources,60,0.44,actual,omb-hist-fy2027
+1941,FY,600,Income Security,Human resources,1855,13.59,actual,omb-hist-fy2027
+1941,FY,650,Social Security,Human resources,91,0.67,actual,omb-hist-fy2027
+1941,FY,700,Veterans Benefits and Services,Human resources,560,4.1,actual,omb-hist-fy2027
+1941,FY,750,Administration of Justice,Other functions,92,0.67,actual,omb-hist-fy2027
+1941,FY,800,General Government,Other functions,306,2.24,actual,omb-hist-fy2027
+1941,FY,900,Net Interest,Net interest,943,6.91,actual,omb-hist-fy2027
+1941,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-547,-4.01,actual,omb-hist-fy2027
+1942,FY,050,National Defense,National defense,25658,73.02,actual,omb-hist-fy2027
+1942,FY,150,International Affairs,Other functions,968,2.75,actual,omb-hist-fy2027
+1942,FY,250,"General Science, Space, and Technology",Other functions,4,0.01,actual,omb-hist-fy2027
+1942,FY,270,Energy,Physical resources,156,0.44,actual,omb-hist-fy2027
+1942,FY,300,Natural Resources and Environment,Physical resources,819,2.33,actual,omb-hist-fy2027
+1942,FY,350,Agriculture,Other functions,344,0.98,actual,omb-hist-fy2027
+1942,FY,370,Commerce and Housing Credit,Physical resources,1521,4.33,actual,omb-hist-fy2027
+1942,FY,400,Transportation,Physical resources,1283,3.65,actual,omb-hist-fy2027
+1942,FY,450,Community and Regional Development,Physical resources,113,0.32,actual,omb-hist-fy2027
+1942,FY,500,"Education, Training, Employment, and Social Services",Human resources,1062,3.02,actual,omb-hist-fy2027
+1942,FY,550,Health,Human resources,71,0.2,actual,omb-hist-fy2027
+1942,FY,600,Income Security,Human resources,1828,5.2,actual,omb-hist-fy2027
+1942,FY,650,Social Security,Human resources,137,0.39,actual,omb-hist-fy2027
+1942,FY,700,Veterans Benefits and Services,Human resources,501,1.43,actual,omb-hist-fy2027
+1942,FY,750,Administration of Justice,Other functions,117,0.33,actual,omb-hist-fy2027
+1942,FY,800,General Government,Other functions,397,1.13,actual,omb-hist-fy2027
+1942,FY,900,Net Interest,Net interest,1052,2.99,actual,omb-hist-fy2027
+1942,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-894,-2.54,actual,omb-hist-fy2027
+1943,FY,050,National Defense,National defense,66699,84.91,actual,omb-hist-fy2027
+1943,FY,150,International Affairs,Other functions,1286,1.64,actual,omb-hist-fy2027
+1943,FY,250,"General Science, Space, and Technology",Other functions,1,0,actual,omb-hist-fy2027
+1943,FY,270,Energy,Physical resources,116,0.15,actual,omb-hist-fy2027
+1943,FY,300,Natural Resources and Environment,Physical resources,726,0.92,actual,omb-hist-fy2027
+1943,FY,350,Agriculture,Other functions,343,0.44,actual,omb-hist-fy2027
+1943,FY,370,Commerce and Housing Credit,Physical resources,2151,2.74,actual,omb-hist-fy2027
+1943,FY,400,Transportation,Physical resources,3220,4.1,actual,omb-hist-fy2027
+1943,FY,450,Community and Regional Development,Physical resources,219,0.28,actual,omb-hist-fy2027
+1943,FY,500,"Education, Training, Employment, and Social Services",Human resources,375,0.48,actual,omb-hist-fy2027
+1943,FY,550,Health,Human resources,92,0.12,actual,omb-hist-fy2027
+1943,FY,600,Income Security,Human resources,1739,2.21,actual,omb-hist-fy2027
+1943,FY,650,Social Security,Human resources,177,0.23,actual,omb-hist-fy2027
+1943,FY,700,Veterans Benefits and Services,Human resources,276,0.35,actual,omb-hist-fy2027
+1943,FY,750,Administration of Justice,Other functions,154,0.2,actual,omb-hist-fy2027
+1943,FY,800,General Government,Other functions,673,0.86,actual,omb-hist-fy2027
+1943,FY,900,Net Interest,Net interest,1529,1.95,actual,omb-hist-fy2027
+1943,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1221,-1.55,actual,omb-hist-fy2027
+1944,FY,050,National Defense,National defense,79143,86.68,actual,omb-hist-fy2027
+1944,FY,150,International Affairs,Other functions,1449,1.59,actual,omb-hist-fy2027
+1944,FY,250,"General Science, Space, and Technology",Other functions,48,0.05,actual,omb-hist-fy2027
+1944,FY,270,Energy,Physical resources,65,0.07,actual,omb-hist-fy2027
+1944,FY,300,Natural Resources and Environment,Physical resources,642,0.7,actual,omb-hist-fy2027
+1944,FY,350,Agriculture,Other functions,1275,1.4,actual,omb-hist-fy2027
+1944,FY,370,Commerce and Housing Credit,Physical resources,624,0.68,actual,omb-hist-fy2027
+1944,FY,400,Transportation,Physical resources,3901,4.27,actual,omb-hist-fy2027
+1944,FY,450,Community and Regional Development,Physical resources,238,0.26,actual,omb-hist-fy2027
+1944,FY,500,"Education, Training, Employment, and Social Services",Human resources,160,0.18,actual,omb-hist-fy2027
+1944,FY,550,Health,Human resources,174,0.19,actual,omb-hist-fy2027
+1944,FY,600,Income Security,Human resources,1503,1.65,actual,omb-hist-fy2027
+1944,FY,650,Social Security,Human resources,217,0.24,actual,omb-hist-fy2027
+1944,FY,700,Veterans Benefits and Services,Human resources,-126,-0.14,actual,omb-hist-fy2027
+1944,FY,750,Administration of Justice,Other functions,192,0.21,actual,omb-hist-fy2027
+1944,FY,800,General Government,Other functions,900,0.99,actual,omb-hist-fy2027
+1944,FY,900,Net Interest,Net interest,2219,2.43,actual,omb-hist-fy2027
+1944,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1320,-1.45,actual,omb-hist-fy2027
+1945,FY,050,National Defense,National defense,82965,89.49,actual,omb-hist-fy2027
+1945,FY,150,International Affairs,Other functions,1913,2.06,actual,omb-hist-fy2027
+1945,FY,250,"General Science, Space, and Technology",Other functions,111,0.12,actual,omb-hist-fy2027
+1945,FY,270,Energy,Physical resources,25,0.03,actual,omb-hist-fy2027
+1945,FY,300,Natural Resources and Environment,Physical resources,455,0.49,actual,omb-hist-fy2027
+1945,FY,350,Agriculture,Other functions,1635,1.76,actual,omb-hist-fy2027
+1945,FY,370,Commerce and Housing Credit,Physical resources,-2630,-2.84,actual,omb-hist-fy2027
+1945,FY,400,Transportation,Physical resources,3654,3.94,actual,omb-hist-fy2027
+1945,FY,450,Community and Regional Development,Physical resources,243,0.26,actual,omb-hist-fy2027
+1945,FY,500,"Education, Training, Employment, and Social Services",Human resources,134,0.14,actual,omb-hist-fy2027
+1945,FY,550,Health,Human resources,211,0.23,actual,omb-hist-fy2027
+1945,FY,600,Income Security,Human resources,1137,1.23,actual,omb-hist-fy2027
+1945,FY,650,Social Security,Human resources,267,0.29,actual,omb-hist-fy2027
+1945,FY,700,Veterans Benefits and Services,Human resources,110,0.12,actual,omb-hist-fy2027
+1945,FY,750,Administration of Justice,Other functions,178,0.19,actual,omb-hist-fy2027
+1945,FY,800,General Government,Other functions,581,0.63,actual,omb-hist-fy2027
+1945,FY,900,Net Interest,Net interest,3112,3.36,actual,omb-hist-fy2027
+1945,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1389,-1.5,actual,omb-hist-fy2027
+1946,FY,050,National Defense,National defense,42681,77.28,actual,omb-hist-fy2027
+1946,FY,150,International Affairs,Other functions,1935,3.5,actual,omb-hist-fy2027
+1946,FY,250,"General Science, Space, and Technology",Other functions,34,0.06,actual,omb-hist-fy2027
+1946,FY,270,Energy,Physical resources,41,0.07,actual,omb-hist-fy2027
+1946,FY,300,Natural Resources and Environment,Physical resources,482,0.87,actual,omb-hist-fy2027
+1946,FY,350,Agriculture,Other functions,610,1.1,actual,omb-hist-fy2027
+1946,FY,370,Commerce and Housing Credit,Physical resources,-1857,-3.36,actual,omb-hist-fy2027
+1946,FY,400,Transportation,Physical resources,1970,3.57,actual,omb-hist-fy2027
+1946,FY,450,Community and Regional Development,Physical resources,200,0.36,actual,omb-hist-fy2027
+1946,FY,500,"Education, Training, Employment, and Social Services",Human resources,85,0.15,actual,omb-hist-fy2027
+1946,FY,550,Health,Human resources,201,0.36,actual,omb-hist-fy2027
+1946,FY,600,Income Security,Human resources,2384,4.32,actual,omb-hist-fy2027
+1946,FY,650,Social Security,Human resources,358,0.65,actual,omb-hist-fy2027
+1946,FY,700,Veterans Benefits and Services,Human resources,2465,4.46,actual,omb-hist-fy2027
+1946,FY,750,Administration of Justice,Other functions,176,0.32,actual,omb-hist-fy2027
+1946,FY,800,General Government,Other functions,825,1.49,actual,omb-hist-fy2027
+1946,FY,900,Net Interest,Net interest,4111,7.44,actual,omb-hist-fy2027
+1946,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1468,-2.66,actual,omb-hist-fy2027
+1947,FY,050,National Defense,National defense,12808,37.13,actual,omb-hist-fy2027
+1947,FY,150,International Affairs,Other functions,5791,16.79,actual,omb-hist-fy2027
+1947,FY,250,"General Science, Space, and Technology",Other functions,5,0.01,actual,omb-hist-fy2027
+1947,FY,270,Energy,Physical resources,18,0.05,actual,omb-hist-fy2027
+1947,FY,300,Natural Resources and Environment,Physical resources,700,2.03,actual,omb-hist-fy2027
+1947,FY,350,Agriculture,Other functions,814,2.36,actual,omb-hist-fy2027
+1947,FY,370,Commerce and Housing Credit,Physical resources,-923,-2.68,actual,omb-hist-fy2027
+1947,FY,400,Transportation,Physical resources,1130,3.28,actual,omb-hist-fy2027
+1947,FY,450,Community and Regional Development,Physical resources,302,0.88,actual,omb-hist-fy2027
+1947,FY,500,"Education, Training, Employment, and Social Services",Human resources,102,0.3,actual,omb-hist-fy2027
+1947,FY,550,Health,Human resources,177,0.51,actual,omb-hist-fy2027
+1947,FY,600,Income Security,Human resources,2820,8.17,actual,omb-hist-fy2027
+1947,FY,650,Social Security,Human resources,466,1.35,actual,omb-hist-fy2027
+1947,FY,700,Veterans Benefits and Services,Human resources,6344,18.39,actual,omb-hist-fy2027
+1947,FY,750,Administration of Justice,Other functions,176,0.51,actual,omb-hist-fy2027
+1947,FY,800,General Government,Other functions,1114,3.23,actual,omb-hist-fy2027
+1947,FY,900,Net Interest,Net interest,4204,12.19,actual,omb-hist-fy2027
+1947,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1552,-4.5,actual,omb-hist-fy2027
+1948,FY,050,National Defense,National defense,9105,30.59,actual,omb-hist-fy2027
+1948,FY,150,International Affairs,Other functions,4566,15.34,actual,omb-hist-fy2027
+1948,FY,250,"General Science, Space, and Technology",Other functions,1,0,actual,omb-hist-fy2027
+1948,FY,270,Energy,Physical resources,292,0.98,actual,omb-hist-fy2027
+1948,FY,300,Natural Resources and Environment,Physical resources,780,2.62,actual,omb-hist-fy2027
+1948,FY,350,Agriculture,Other functions,69,0.23,actual,omb-hist-fy2027
+1948,FY,370,Commerce and Housing Credit,Physical resources,306,1.03,actual,omb-hist-fy2027
+1948,FY,400,Transportation,Physical resources,787,2.64,actual,omb-hist-fy2027
+1948,FY,450,Community and Regional Development,Physical resources,78,0.26,actual,omb-hist-fy2027
+1948,FY,500,"Education, Training, Employment, and Social Services",Human resources,191,0.64,actual,omb-hist-fy2027
+1948,FY,550,Health,Human resources,162,0.54,actual,omb-hist-fy2027
+1948,FY,600,Income Security,Human resources,2499,8.4,actual,omb-hist-fy2027
+1948,FY,650,Social Security,Human resources,558,1.87,actual,omb-hist-fy2027
+1948,FY,700,Veterans Benefits and Services,Human resources,6457,21.69,actual,omb-hist-fy2027
+1948,FY,750,Administration of Justice,Other functions,170,0.57,actual,omb-hist-fy2027
+1948,FY,800,General Government,Other functions,1045,3.51,actual,omb-hist-fy2027
+1948,FY,900,Net Interest,Net interest,4341,14.58,actual,omb-hist-fy2027
+1948,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1643,-5.52,actual,omb-hist-fy2027
+1949,FY,050,National Defense,National defense,13150,33.86,actual,omb-hist-fy2027
+1949,FY,150,International Affairs,Other functions,6052,15.58,actual,omb-hist-fy2027
+1949,FY,250,"General Science, Space, and Technology",Other functions,48,0.12,actual,omb-hist-fy2027
+1949,FY,270,Energy,Physical resources,341,0.88,actual,omb-hist-fy2027
+1949,FY,300,Natural Resources and Environment,Physical resources,1080,2.78,actual,omb-hist-fy2027
+1949,FY,350,Agriculture,Other functions,1924,4.95,actual,omb-hist-fy2027
+1949,FY,370,Commerce and Housing Credit,Physical resources,800,2.06,actual,omb-hist-fy2027
+1949,FY,400,Transportation,Physical resources,916,2.36,actual,omb-hist-fy2027
+1949,FY,450,Community and Regional Development,Physical resources,-33,-0.08,actual,omb-hist-fy2027
+1949,FY,500,"Education, Training, Employment, and Social Services",Human resources,178,0.46,actual,omb-hist-fy2027
+1949,FY,550,Health,Human resources,197,0.51,actual,omb-hist-fy2027
+1949,FY,600,Income Security,Human resources,3174,8.17,actual,omb-hist-fy2027
+1949,FY,650,Social Security,Human resources,657,1.69,actual,omb-hist-fy2027
+1949,FY,700,Veterans Benefits and Services,Human resources,6599,16.99,actual,omb-hist-fy2027
+1949,FY,750,Administration of Justice,Other functions,184,0.47,actual,omb-hist-fy2027
+1949,FY,800,General Government,Other functions,824,2.12,actual,omb-hist-fy2027
+1949,FY,900,Net Interest,Net interest,4523,11.65,actual,omb-hist-fy2027
+1949,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1779,-4.58,actual,omb-hist-fy2027
+1950,FY,050,National Defense,National defense,13724,32.24,actual,omb-hist-fy2027
+1950,FY,150,International Affairs,Other functions,4673,10.98,actual,omb-hist-fy2027
+1950,FY,250,"General Science, Space, and Technology",Other functions,55,0.13,actual,omb-hist-fy2027
+1950,FY,270,Energy,Physical resources,327,0.77,actual,omb-hist-fy2027
+1950,FY,300,Natural Resources and Environment,Physical resources,1308,3.07,actual,omb-hist-fy2027
+1950,FY,350,Agriculture,Other functions,2049,4.81,actual,omb-hist-fy2027
+1950,FY,370,Commerce and Housing Credit,Physical resources,1035,2.43,actual,omb-hist-fy2027
+1950,FY,400,Transportation,Physical resources,967,2.27,actual,omb-hist-fy2027
+1950,FY,450,Community and Regional Development,Physical resources,30,0.07,actual,omb-hist-fy2027
+1950,FY,500,"Education, Training, Employment, and Social Services",Human resources,241,0.57,actual,omb-hist-fy2027
+1950,FY,550,Health,Human resources,268,0.63,actual,omb-hist-fy2027
+1950,FY,600,Income Security,Human resources,4097,9.63,actual,omb-hist-fy2027
+1950,FY,650,Social Security,Human resources,781,1.83,actual,omb-hist-fy2027
+1950,FY,700,Veterans Benefits and Services,Human resources,8834,20.76,actual,omb-hist-fy2027
+1950,FY,750,Administration of Justice,Other functions,193,0.45,actual,omb-hist-fy2027
+1950,FY,800,General Government,Other functions,986,2.32,actual,omb-hist-fy2027
+1950,FY,900,Net Interest,Net interest,4812,11.31,actual,omb-hist-fy2027
+1950,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-1817,-4.27,actual,omb-hist-fy2027
+1951,FY,050,National Defense,National defense,23566,51.78,actual,omb-hist-fy2027
+1951,FY,150,International Affairs,Other functions,3647,8.01,actual,omb-hist-fy2027
+1951,FY,250,"General Science, Space, and Technology",Other functions,51,0.11,actual,omb-hist-fy2027
+1951,FY,270,Energy,Physical resources,383,0.84,actual,omb-hist-fy2027
+1951,FY,300,Natural Resources and Environment,Physical resources,1310,2.88,actual,omb-hist-fy2027
+1951,FY,350,Agriculture,Other functions,-323,-0.71,actual,omb-hist-fy2027
+1951,FY,370,Commerce and Housing Credit,Physical resources,1228,2.7,actual,omb-hist-fy2027
+1951,FY,400,Transportation,Physical resources,956,2.1,actual,omb-hist-fy2027
+1951,FY,450,Community and Regional Development,Physical resources,47,0.1,actual,omb-hist-fy2027
+1951,FY,500,"Education, Training, Employment, and Social Services",Human resources,235,0.52,actual,omb-hist-fy2027
+1951,FY,550,Health,Human resources,323,0.71,actual,omb-hist-fy2027
+1951,FY,600,Income Security,Human resources,3352,7.36,actual,omb-hist-fy2027
+1951,FY,650,Social Security,Human resources,1565,3.44,actual,omb-hist-fy2027
+1951,FY,700,Veterans Benefits and Services,Human resources,5526,12.14,actual,omb-hist-fy2027
+1951,FY,750,Administration of Justice,Other functions,218,0.48,actual,omb-hist-fy2027
+1951,FY,800,General Government,Other functions,1097,2.41,actual,omb-hist-fy2027
+1951,FY,900,Net Interest,Net interest,4665,10.25,actual,omb-hist-fy2027
+1951,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-2332,-5.12,actual,omb-hist-fy2027
+1952,FY,050,National Defense,National defense,46089,68.09,actual,omb-hist-fy2027
+1952,FY,150,International Affairs,Other functions,2691,3.98,actual,omb-hist-fy2027
+1952,FY,250,"General Science, Space, and Technology",Other functions,49,0.07,actual,omb-hist-fy2027
+1952,FY,270,Energy,Physical resources,474,0.7,actual,omb-hist-fy2027
+1952,FY,300,Natural Resources and Environment,Physical resources,1233,1.82,actual,omb-hist-fy2027
+1952,FY,350,Agriculture,Other functions,176,0.26,actual,omb-hist-fy2027
+1952,FY,370,Commerce and Housing Credit,Physical resources,1278,1.89,actual,omb-hist-fy2027
+1952,FY,400,Transportation,Physical resources,1124,1.66,actual,omb-hist-fy2027
+1952,FY,450,Community and Regional Development,Physical resources,73,0.11,actual,omb-hist-fy2027
+1952,FY,500,"Education, Training, Employment, and Social Services",Human resources,339,0.5,actual,omb-hist-fy2027
+1952,FY,550,Health,Human resources,347,0.51,actual,omb-hist-fy2027
+1952,FY,600,Income Security,Human resources,3655,5.4,actual,omb-hist-fy2027
+1952,FY,650,Social Security,Human resources,2063,3.05,actual,omb-hist-fy2027
+1952,FY,700,Veterans Benefits and Services,Human resources,5341,7.89,actual,omb-hist-fy2027
+1952,FY,750,Administration of Justice,Other functions,267,0.39,actual,omb-hist-fy2027
+1952,FY,800,General Government,Other functions,1163,1.72,actual,omb-hist-fy2027
+1952,FY,900,Net Interest,Net interest,4701,6.95,actual,omb-hist-fy2027
+1952,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-3377,-4.99,actual,omb-hist-fy2027
+1953,FY,050,National Defense,National defense,52802,69.38,actual,omb-hist-fy2027
+1953,FY,150,International Affairs,Other functions,2119,2.78,actual,omb-hist-fy2027
+1953,FY,250,"General Science, Space, and Technology",Other functions,49,0.06,actual,omb-hist-fy2027
+1953,FY,270,Energy,Physical resources,425,0.56,actual,omb-hist-fy2027
+1953,FY,300,Natural Resources and Environment,Physical resources,1289,1.69,actual,omb-hist-fy2027
+1953,FY,350,Agriculture,Other functions,2253,2.96,actual,omb-hist-fy2027
+1953,FY,370,Commerce and Housing Credit,Physical resources,910,1.2,actual,omb-hist-fy2027
+1953,FY,400,Transportation,Physical resources,1264,1.66,actual,omb-hist-fy2027
+1953,FY,450,Community and Regional Development,Physical resources,117,0.15,actual,omb-hist-fy2027
+1953,FY,500,"Education, Training, Employment, and Social Services",Human resources,441,0.58,actual,omb-hist-fy2027
+1953,FY,550,Health,Human resources,336,0.44,actual,omb-hist-fy2027
+1953,FY,600,Income Security,Human resources,3823,5.02,actual,omb-hist-fy2027
+1953,FY,650,Social Security,Human resources,2717,3.57,actual,omb-hist-fy2027
+1953,FY,700,Veterans Benefits and Services,Human resources,4519,5.94,actual,omb-hist-fy2027
+1953,FY,750,Administration of Justice,Other functions,243,0.32,actual,omb-hist-fy2027
+1953,FY,800,General Government,Other functions,1209,1.59,actual,omb-hist-fy2027
+1953,FY,900,Net Interest,Net interest,5156,6.78,actual,omb-hist-fy2027
+1953,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-3571,-4.69,actual,omb-hist-fy2027
+1954,FY,050,National Defense,National defense,49266,69.53,actual,omb-hist-fy2027
+1954,FY,150,International Affairs,Other functions,1596,2.25,actual,omb-hist-fy2027
+1954,FY,250,"General Science, Space, and Technology",Other functions,46,0.06,actual,omb-hist-fy2027
+1954,FY,270,Energy,Physical resources,432,0.61,actual,omb-hist-fy2027
+1954,FY,300,Natural Resources and Environment,Physical resources,1007,1.42,actual,omb-hist-fy2027
+1954,FY,350,Agriculture,Other functions,1817,2.56,actual,omb-hist-fy2027
+1954,FY,370,Commerce and Housing Credit,Physical resources,-184,-0.26,actual,omb-hist-fy2027
+1954,FY,400,Transportation,Physical resources,1229,1.73,actual,omb-hist-fy2027
+1954,FY,450,Community and Regional Development,Physical resources,100,0.14,actual,omb-hist-fy2027
+1954,FY,500,"Education, Training, Employment, and Social Services",Human resources,370,0.52,actual,omb-hist-fy2027
+1954,FY,550,Health,Human resources,307,0.43,actual,omb-hist-fy2027
+1954,FY,600,Income Security,Human resources,4434,6.26,actual,omb-hist-fy2027
+1954,FY,650,Social Security,Human resources,3352,4.73,actual,omb-hist-fy2027
+1954,FY,700,Veterans Benefits and Services,Human resources,4613,6.51,actual,omb-hist-fy2027
+1954,FY,750,Administration of Justice,Other functions,257,0.36,actual,omb-hist-fy2027
+1954,FY,800,General Government,Other functions,799,1.13,actual,omb-hist-fy2027
+1954,FY,900,Net Interest,Net interest,4811,6.79,actual,omb-hist-fy2027
+1954,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-3397,-4.79,actual,omb-hist-fy2027
+1955,FY,050,National Defense,National defense,42729,62.43,actual,omb-hist-fy2027
+1955,FY,150,International Affairs,Other functions,2223,3.25,actual,omb-hist-fy2027
+1955,FY,250,"General Science, Space, and Technology",Other functions,74,0.11,actual,omb-hist-fy2027
+1955,FY,270,Energy,Physical resources,325,0.47,actual,omb-hist-fy2027
+1955,FY,300,Natural Resources and Environment,Physical resources,940,1.37,actual,omb-hist-fy2027
+1955,FY,350,Agriculture,Other functions,3514,5.13,actual,omb-hist-fy2027
+1955,FY,370,Commerce and Housing Credit,Physical resources,92,0.13,actual,omb-hist-fy2027
+1955,FY,400,Transportation,Physical resources,1246,1.82,actual,omb-hist-fy2027
+1955,FY,450,Community and Regional Development,Physical resources,129,0.19,actual,omb-hist-fy2027
+1955,FY,500,"Education, Training, Employment, and Social Services",Human resources,445,0.65,actual,omb-hist-fy2027
+1955,FY,550,Health,Human resources,291,0.43,actual,omb-hist-fy2027
+1955,FY,600,Income Security,Human resources,5071,7.41,actual,omb-hist-fy2027
+1955,FY,650,Social Security,Human resources,4427,6.47,actual,omb-hist-fy2027
+1955,FY,700,Veterans Benefits and Services,Human resources,4675,6.83,actual,omb-hist-fy2027
+1955,FY,750,Administration of Justice,Other functions,256,0.37,actual,omb-hist-fy2027
+1955,FY,800,General Government,Other functions,651,0.95,actual,omb-hist-fy2027
+1955,FY,900,Net Interest,Net interest,4850,7.09,actual,omb-hist-fy2027
+1955,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-3493,-5.1,actual,omb-hist-fy2027
+1956,FY,050,National Defense,National defense,42523,60.2,actual,omb-hist-fy2027
+1956,FY,150,International Affairs,Other functions,2414,3.42,actual,omb-hist-fy2027
+1956,FY,250,"General Science, Space, and Technology",Other functions,79,0.11,actual,omb-hist-fy2027
+1956,FY,270,Energy,Physical resources,174,0.25,actual,omb-hist-fy2027
+1956,FY,300,Natural Resources and Environment,Physical resources,870,1.23,actual,omb-hist-fy2027
+1956,FY,350,Agriculture,Other functions,3486,4.93,actual,omb-hist-fy2027
+1956,FY,370,Commerce and Housing Credit,Physical resources,506,0.72,actual,omb-hist-fy2027
+1956,FY,400,Transportation,Physical resources,1450,2.05,actual,omb-hist-fy2027
+1956,FY,450,Community and Regional Development,Physical resources,92,0.13,actual,omb-hist-fy2027
+1956,FY,500,"Education, Training, Employment, and Social Services",Human resources,591,0.84,actual,omb-hist-fy2027
+1956,FY,550,Health,Human resources,359,0.51,actual,omb-hist-fy2027
+1956,FY,600,Income Security,Human resources,4734,6.7,actual,omb-hist-fy2027
+1956,FY,650,Social Security,Human resources,5478,7.75,actual,omb-hist-fy2027
+1956,FY,700,Veterans Benefits and Services,Human resources,4891,6.92,actual,omb-hist-fy2027
+1956,FY,750,Administration of Justice,Other functions,302,0.43,actual,omb-hist-fy2027
+1956,FY,800,General Government,Other functions,1201,1.7,actual,omb-hist-fy2027
+1956,FY,900,Net Interest,Net interest,5079,7.19,actual,omb-hist-fy2027
+1956,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-3589,-5.08,actual,omb-hist-fy2027
+1957,FY,050,National Defense,National defense,45430,59.33,actual,omb-hist-fy2027
+1957,FY,150,International Affairs,Other functions,3147,4.11,actual,omb-hist-fy2027
+1957,FY,250,"General Science, Space, and Technology",Other functions,122,0.16,actual,omb-hist-fy2027
+1957,FY,270,Energy,Physical resources,240,0.31,actual,omb-hist-fy2027
+1957,FY,300,Natural Resources and Environment,Physical resources,1098,1.43,actual,omb-hist-fy2027
+1957,FY,350,Agriculture,Other functions,2288,2.99,actual,omb-hist-fy2027
+1957,FY,370,Commerce and Housing Credit,Physical resources,1424,1.86,actual,omb-hist-fy2027
+1957,FY,400,Transportation,Physical resources,1662,2.17,actual,omb-hist-fy2027
+1957,FY,450,Community and Regional Development,Physical resources,135,0.18,actual,omb-hist-fy2027
+1957,FY,500,"Education, Training, Employment, and Social Services",Human resources,590,0.77,actual,omb-hist-fy2027
+1957,FY,550,Health,Human resources,479,0.63,actual,omb-hist-fy2027
+1957,FY,600,Income Security,Human resources,5427,7.09,actual,omb-hist-fy2027
+1957,FY,650,Social Security,Human resources,6661,8.7,actual,omb-hist-fy2027
+1957,FY,700,Veterans Benefits and Services,Human resources,5005,6.54,actual,omb-hist-fy2027
+1957,FY,750,Administration of Justice,Other functions,303,0.4,actual,omb-hist-fy2027
+1957,FY,800,General Government,Other functions,1360,1.78,actual,omb-hist-fy2027
+1957,FY,900,Net Interest,Net interest,5354,6.99,actual,omb-hist-fy2027
+1957,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-4146,-5.41,actual,omb-hist-fy2027
+1958,FY,050,National Defense,National defense,46815,56.81,actual,omb-hist-fy2027
+1958,FY,150,International Affairs,Other functions,3364,4.08,actual,omb-hist-fy2027
+1958,FY,250,"General Science, Space, and Technology",Other functions,141,0.17,actual,omb-hist-fy2027
+1958,FY,270,Energy,Physical resources,348,0.42,actual,omb-hist-fy2027
+1958,FY,300,Natural Resources and Environment,Physical resources,1407,1.71,actual,omb-hist-fy2027
+1958,FY,350,Agriculture,Other functions,2411,2.93,actual,omb-hist-fy2027
+1958,FY,370,Commerce and Housing Credit,Physical resources,930,1.13,actual,omb-hist-fy2027
+1958,FY,400,Transportation,Physical resources,2334,2.83,actual,omb-hist-fy2027
+1958,FY,450,Community and Regional Development,Physical resources,169,0.21,actual,omb-hist-fy2027
+1958,FY,500,"Education, Training, Employment, and Social Services",Human resources,643,0.78,actual,omb-hist-fy2027
+1958,FY,550,Health,Human resources,541,0.66,actual,omb-hist-fy2027
+1958,FY,600,Income Security,Human resources,7535,9.14,actual,omb-hist-fy2027
+1958,FY,650,Social Security,Human resources,8219,9.97,actual,omb-hist-fy2027
+1958,FY,700,Veterans Benefits and Services,Human resources,5350,6.49,actual,omb-hist-fy2027
+1958,FY,750,Administration of Justice,Other functions,325,0.39,actual,omb-hist-fy2027
+1958,FY,800,General Government,Other functions,655,0.79,actual,omb-hist-fy2027
+1958,FY,900,Net Interest,Net interest,5604,6.8,actual,omb-hist-fy2027
+1958,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-4385,-5.32,actual,omb-hist-fy2027
+1959,FY,050,National Defense,National defense,49015,53.22,actual,omb-hist-fy2027
+1959,FY,150,International Affairs,Other functions,3144,3.41,actual,omb-hist-fy2027
+1959,FY,250,"General Science, Space, and Technology",Other functions,294,0.32,actual,omb-hist-fy2027
+1959,FY,270,Energy,Physical resources,382,0.41,actual,omb-hist-fy2027
+1959,FY,300,Natural Resources and Environment,Physical resources,1632,1.77,actual,omb-hist-fy2027
+1959,FY,350,Agriculture,Other functions,4509,4.9,actual,omb-hist-fy2027
+1959,FY,370,Commerce and Housing Credit,Physical resources,1933,2.1,actual,omb-hist-fy2027
+1959,FY,400,Transportation,Physical resources,3655,3.97,actual,omb-hist-fy2027
+1959,FY,450,Community and Regional Development,Physical resources,211,0.23,actual,omb-hist-fy2027
+1959,FY,500,"Education, Training, Employment, and Social Services",Human resources,789,0.86,actual,omb-hist-fy2027
+1959,FY,550,Health,Human resources,685,0.74,actual,omb-hist-fy2027
+1959,FY,600,Income Security,Human resources,8239,8.95,actual,omb-hist-fy2027
+1959,FY,650,Social Security,Human resources,9737,10.57,actual,omb-hist-fy2027
+1959,FY,700,Veterans Benefits and Services,Human resources,5443,5.91,actual,omb-hist-fy2027
+1959,FY,750,Administration of Justice,Other functions,356,0.39,actual,omb-hist-fy2027
+1959,FY,800,General Government,Other functions,926,1.01,actual,omb-hist-fy2027
+1959,FY,900,Net Interest,Net interest,5762,6.26,actual,omb-hist-fy2027
+1959,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-4613,-5.01,actual,omb-hist-fy2027
+1960,FY,050,National Defense,National defense,48130,52.21,actual,omb-hist-fy2027
+1960,FY,150,International Affairs,Other functions,2988,3.24,actual,omb-hist-fy2027
+1960,FY,250,"General Science, Space, and Technology",Other functions,599,0.65,actual,omb-hist-fy2027
+1960,FY,270,Energy,Physical resources,464,0.5,actual,omb-hist-fy2027
+1960,FY,300,Natural Resources and Environment,Physical resources,1559,1.69,actual,omb-hist-fy2027
+1960,FY,350,Agriculture,Other functions,2623,2.85,actual,omb-hist-fy2027
+1960,FY,370,Commerce and Housing Credit,Physical resources,1618,1.76,actual,omb-hist-fy2027
+1960,FY,400,Transportation,Physical resources,4126,4.48,actual,omb-hist-fy2027
+1960,FY,450,Community and Regional Development,Physical resources,224,0.24,actual,omb-hist-fy2027
+1960,FY,500,"Education, Training, Employment, and Social Services",Human resources,968,1.05,actual,omb-hist-fy2027
+1960,FY,550,Health,Human resources,795,0.86,actual,omb-hist-fy2027
+1960,FY,600,Income Security,Human resources,7378,8,actual,omb-hist-fy2027
+1960,FY,650,Social Security,Human resources,11602,12.58,actual,omb-hist-fy2027
+1960,FY,700,Veterans Benefits and Services,Human resources,5441,5.9,actual,omb-hist-fy2027
+1960,FY,750,Administration of Justice,Other functions,366,0.4,actual,omb-hist-fy2027
+1960,FY,800,General Government,Other functions,1184,1.28,actual,omb-hist-fy2027
+1960,FY,900,Net Interest,Net interest,6947,7.54,actual,omb-hist-fy2027
+1960,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-4820,-5.23,actual,omb-hist-fy2027
+1961,FY,050,National Defense,National defense,49601,50.76,actual,omb-hist-fy2027
+1961,FY,150,International Affairs,Other functions,3184,3.26,actual,omb-hist-fy2027
+1961,FY,250,"General Science, Space, and Technology",Other functions,1042,1.07,actual,omb-hist-fy2027
+1961,FY,270,Energy,Physical resources,510,0.52,actual,omb-hist-fy2027
+1961,FY,300,Natural Resources and Environment,Physical resources,1779,1.82,actual,omb-hist-fy2027
+1961,FY,350,Agriculture,Other functions,2641,2.7,actual,omb-hist-fy2027
+1961,FY,370,Commerce and Housing Credit,Physical resources,1203,1.23,actual,omb-hist-fy2027
+1961,FY,400,Transportation,Physical resources,3987,4.08,actual,omb-hist-fy2027
+1961,FY,450,Community and Regional Development,Physical resources,275,0.28,actual,omb-hist-fy2027
+1961,FY,500,"Education, Training, Employment, and Social Services",Human resources,1063,1.09,actual,omb-hist-fy2027
+1961,FY,550,Health,Human resources,913,0.93,actual,omb-hist-fy2027
+1961,FY,600,Income Security,Human resources,9683,9.91,actual,omb-hist-fy2027
+1961,FY,650,Social Security,Human resources,12474,12.76,actual,omb-hist-fy2027
+1961,FY,700,Veterans Benefits and Services,Human resources,5705,5.84,actual,omb-hist-fy2027
+1961,FY,750,Administration of Justice,Other functions,400,0.41,actual,omb-hist-fy2027
+1961,FY,800,General Government,Other functions,1354,1.39,actual,omb-hist-fy2027
+1961,FY,900,Net Interest,Net interest,6716,6.87,actual,omb-hist-fy2027
+1961,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-4807,-4.92,actual,omb-hist-fy2027
+1962,FY,050,National Defense,National defense,52345,49,actual,omb-hist-fy2027
+1962,FY,150,International Affairs,Other functions,5639,5.28,actual,omb-hist-fy2027
+1962,FY,250,"General Science, Space, and Technology",Other functions,1723,1.61,actual,omb-hist-fy2027
+1962,FY,270,Energy,Physical resources,604,0.57,actual,omb-hist-fy2027
+1962,FY,300,Natural Resources and Environment,Physical resources,2044,1.91,actual,omb-hist-fy2027
+1962,FY,350,Agriculture,Other functions,3562,3.33,actual,omb-hist-fy2027
+1962,FY,370,Commerce and Housing Credit,Physical resources,1424,1.33,actual,omb-hist-fy2027
+1962,FY,400,Transportation,Physical resources,4290,4.02,actual,omb-hist-fy2027
+1962,FY,450,Community and Regional Development,Physical resources,469,0.44,actual,omb-hist-fy2027
+1962,FY,500,"Education, Training, Employment, and Social Services",Human resources,1241,1.16,actual,omb-hist-fy2027
+1962,FY,550,Health,Human resources,1198,1.12,actual,omb-hist-fy2027
+1962,FY,600,Income Security,Human resources,9198,8.61,actual,omb-hist-fy2027
+1962,FY,650,Social Security,Human resources,14365,13.45,actual,omb-hist-fy2027
+1962,FY,700,Veterans Benefits and Services,Human resources,5628,5.27,actual,omb-hist-fy2027
+1962,FY,750,Administration of Justice,Other functions,429,0.4,actual,omb-hist-fy2027
+1962,FY,800,General Government,Other functions,1049,0.98,actual,omb-hist-fy2027
+1962,FY,900,Net Interest,Net interest,6889,6.45,actual,omb-hist-fy2027
+1962,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-5274,-4.94,actual,omb-hist-fy2027
+1963,FY,050,National Defense,National defense,53400,47.97,actual,omb-hist-fy2027
+1963,FY,150,International Affairs,Other functions,5308,4.77,actual,omb-hist-fy2027
+1963,FY,250,"General Science, Space, and Technology",Other functions,3051,2.74,actual,omb-hist-fy2027
+1963,FY,270,Energy,Physical resources,530,0.48,actual,omb-hist-fy2027
+1963,FY,300,Natural Resources and Environment,Physical resources,2251,2.02,actual,omb-hist-fy2027
+1963,FY,350,Agriculture,Other functions,4384,3.94,actual,omb-hist-fy2027
+1963,FY,370,Commerce and Housing Credit,Physical resources,62,0.06,actual,omb-hist-fy2027
+1963,FY,400,Transportation,Physical resources,4596,4.13,actual,omb-hist-fy2027
+1963,FY,450,Community and Regional Development,Physical resources,574,0.52,actual,omb-hist-fy2027
+1963,FY,500,"Education, Training, Employment, and Social Services",Human resources,1458,1.31,actual,omb-hist-fy2027
+1963,FY,550,Health,Human resources,1451,1.3,actual,omb-hist-fy2027
+1963,FY,600,Income Security,Human resources,9304,8.36,actual,omb-hist-fy2027
+1963,FY,650,Social Security,Human resources,15788,14.18,actual,omb-hist-fy2027
+1963,FY,700,Veterans Benefits and Services,Human resources,5521,4.96,actual,omb-hist-fy2027
+1963,FY,750,Administration of Justice,Other functions,465,0.42,actual,omb-hist-fy2027
+1963,FY,800,General Government,Other functions,1230,1.1,actual,omb-hist-fy2027
+1963,FY,900,Net Interest,Net interest,7740,6.95,actual,omb-hist-fy2027
+1963,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-5797,-5.21,actual,omb-hist-fy2027
+1964,FY,050,National Defense,National defense,54757,46.2,actual,omb-hist-fy2027
+1964,FY,150,International Affairs,Other functions,4945,4.17,actual,omb-hist-fy2027
+1964,FY,250,"General Science, Space, and Technology",Other functions,4897,4.13,actual,omb-hist-fy2027
+1964,FY,270,Energy,Physical resources,572,0.48,actual,omb-hist-fy2027
+1964,FY,300,Natural Resources and Environment,Physical resources,2364,1.99,actual,omb-hist-fy2027
+1964,FY,350,Agriculture,Other functions,4609,3.89,actual,omb-hist-fy2027
+1964,FY,370,Commerce and Housing Credit,Physical resources,418,0.35,actual,omb-hist-fy2027
+1964,FY,400,Transportation,Physical resources,5242,4.42,actual,omb-hist-fy2027
+1964,FY,450,Community and Regional Development,Physical resources,933,0.79,actual,omb-hist-fy2027
+1964,FY,500,"Education, Training, Employment, and Social Services",Human resources,1555,1.31,actual,omb-hist-fy2027
+1964,FY,550,Health,Human resources,1788,1.51,actual,omb-hist-fy2027
+1964,FY,600,Income Security,Human resources,9650,8.14,actual,omb-hist-fy2027
+1964,FY,650,Social Security,Human resources,16620,14.02,actual,omb-hist-fy2027
+1964,FY,700,Veterans Benefits and Services,Human resources,5682,4.79,actual,omb-hist-fy2027
+1964,FY,750,Administration of Justice,Other functions,489,0.41,actual,omb-hist-fy2027
+1964,FY,800,General Government,Other functions,1518,1.28,actual,omb-hist-fy2027
+1964,FY,900,Net Interest,Net interest,8199,6.92,actual,omb-hist-fy2027
+1964,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-5708,-4.82,actual,omb-hist-fy2027
+1965,FY,050,National Defense,National defense,50620,42.82,actual,omb-hist-fy2027
+1965,FY,150,International Affairs,Other functions,5273,4.46,actual,omb-hist-fy2027
+1965,FY,250,"General Science, Space, and Technology",Other functions,5823,4.93,actual,omb-hist-fy2027
+1965,FY,270,Energy,Physical resources,699,0.59,actual,omb-hist-fy2027
+1965,FY,300,Natural Resources and Environment,Physical resources,2531,2.14,actual,omb-hist-fy2027
+1965,FY,350,Agriculture,Other functions,3954,3.34,actual,omb-hist-fy2027
+1965,FY,370,Commerce and Housing Credit,Physical resources,1157,0.98,actual,omb-hist-fy2027
+1965,FY,400,Transportation,Physical resources,5763,4.87,actual,omb-hist-fy2027
+1965,FY,450,Community and Regional Development,Physical resources,1114,0.94,actual,omb-hist-fy2027
+1965,FY,500,"Education, Training, Employment, and Social Services",Human resources,2140,1.81,actual,omb-hist-fy2027
+1965,FY,550,Health,Human resources,1791,1.51,actual,omb-hist-fy2027
+1965,FY,600,Income Security,Human resources,9462,8,actual,omb-hist-fy2027
+1965,FY,650,Social Security,Human resources,17460,14.77,actual,omb-hist-fy2027
+1965,FY,700,Veterans Benefits and Services,Human resources,5723,4.84,actual,omb-hist-fy2027
+1965,FY,750,Administration of Justice,Other functions,536,0.45,actual,omb-hist-fy2027
+1965,FY,800,General Government,Other functions,1499,1.27,actual,omb-hist-fy2027
+1965,FY,900,Net Interest,Net interest,8591,7.27,actual,omb-hist-fy2027
+1965,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-5908,-5,actual,omb-hist-fy2027
+1966,FY,050,National Defense,National defense,58111,43.19,actual,omb-hist-fy2027
+1966,FY,150,International Affairs,Other functions,5580,4.15,actual,omb-hist-fy2027
+1966,FY,250,"General Science, Space, and Technology",Other functions,6717,4.99,actual,omb-hist-fy2027
+1966,FY,270,Energy,Physical resources,612,0.45,actual,omb-hist-fy2027
+1966,FY,300,Natural Resources and Environment,Physical resources,2719,2.02,actual,omb-hist-fy2027
+1966,FY,350,Agriculture,Other functions,2447,1.82,actual,omb-hist-fy2027
+1966,FY,370,Commerce and Housing Credit,Physical resources,3245,2.41,actual,omb-hist-fy2027
+1966,FY,400,Transportation,Physical resources,5730,4.26,actual,omb-hist-fy2027
+1966,FY,450,Community and Regional Development,Physical resources,1105,0.82,actual,omb-hist-fy2027
+1966,FY,500,"Education, Training, Employment, and Social Services",Human resources,4363,3.24,actual,omb-hist-fy2027
+1966,FY,550,Health,Human resources,2543,1.89,actual,omb-hist-fy2027
+1966,FY,570,Medicare,Human resources,64,0.05,actual,omb-hist-fy2027
+1966,FY,600,Income Security,Human resources,9671,7.19,actual,omb-hist-fy2027
+1966,FY,650,Social Security,Human resources,20694,15.38,actual,omb-hist-fy2027
+1966,FY,700,Veterans Benefits and Services,Human resources,5923,4.4,actual,omb-hist-fy2027
+1966,FY,750,Administration of Justice,Other functions,564,0.42,actual,omb-hist-fy2027
+1966,FY,800,General Government,Other functions,1603,1.19,actual,omb-hist-fy2027
+1966,FY,900,Net Interest,Net interest,9386,6.98,actual,omb-hist-fy2027
+1966,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-6542,-4.86,actual,omb-hist-fy2027
+1967,FY,050,National Defense,National defense,71417,45.35,actual,omb-hist-fy2027
+1967,FY,150,International Affairs,Other functions,5566,3.53,actual,omb-hist-fy2027
+1967,FY,250,"General Science, Space, and Technology",Other functions,6233,3.96,actual,omb-hist-fy2027
+1967,FY,270,Energy,Physical resources,782,0.5,actual,omb-hist-fy2027
+1967,FY,300,Natural Resources and Environment,Physical resources,2869,1.82,actual,omb-hist-fy2027
+1967,FY,350,Agriculture,Other functions,2990,1.9,actual,omb-hist-fy2027
+1967,FY,370,Commerce and Housing Credit,Physical resources,3979,2.53,actual,omb-hist-fy2027
+1967,FY,400,Transportation,Physical resources,5936,3.77,actual,omb-hist-fy2027
+1967,FY,450,Community and Regional Development,Physical resources,1108,0.7,actual,omb-hist-fy2027
+1967,FY,500,"Education, Training, Employment, and Social Services",Human resources,6453,4.1,actual,omb-hist-fy2027
+1967,FY,550,Health,Human resources,3351,2.13,actual,omb-hist-fy2027
+1967,FY,570,Medicare,Human resources,2748,1.75,actual,omb-hist-fy2027
+1967,FY,600,Income Security,Human resources,10253,6.51,actual,omb-hist-fy2027
+1967,FY,650,Social Security,Human resources,21725,13.8,actual,omb-hist-fy2027
+1967,FY,700,Veterans Benefits and Services,Human resources,6743,4.28,actual,omb-hist-fy2027
+1967,FY,750,Administration of Justice,Other functions,618,0.39,actual,omb-hist-fy2027
+1967,FY,800,General Government,Other functions,1719,1.09,actual,omb-hist-fy2027
+1967,FY,900,Net Interest,Net interest,10268,6.52,actual,omb-hist-fy2027
+1967,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-7294,-4.63,actual,omb-hist-fy2027
+1968,FY,050,National Defense,National defense,81926,45.99,actual,omb-hist-fy2027
+1968,FY,150,International Affairs,Other functions,5301,2.98,actual,omb-hist-fy2027
+1968,FY,250,"General Science, Space, and Technology",Other functions,5524,3.1,actual,omb-hist-fy2027
+1968,FY,270,Energy,Physical resources,1037,0.58,actual,omb-hist-fy2027
+1968,FY,300,Natural Resources and Environment,Physical resources,2988,1.68,actual,omb-hist-fy2027
+1968,FY,350,Agriculture,Other functions,4544,2.55,actual,omb-hist-fy2027
+1968,FY,370,Commerce and Housing Credit,Physical resources,4280,2.4,actual,omb-hist-fy2027
+1968,FY,400,Transportation,Physical resources,6316,3.55,actual,omb-hist-fy2027
+1968,FY,450,Community and Regional Development,Physical resources,1382,0.78,actual,omb-hist-fy2027
+1968,FY,500,"Education, Training, Employment, and Social Services",Human resources,7634,4.29,actual,omb-hist-fy2027
+1968,FY,550,Health,Human resources,4390,2.46,actual,omb-hist-fy2027
+1968,FY,570,Medicare,Human resources,4649,2.61,actual,omb-hist-fy2027
+1968,FY,600,Income Security,Human resources,11806,6.63,actual,omb-hist-fy2027
+1968,FY,650,Social Security,Human resources,23854,13.39,actual,omb-hist-fy2027
+1968,FY,700,Veterans Benefits and Services,Human resources,7042,3.95,actual,omb-hist-fy2027
+1968,FY,750,Administration of Justice,Other functions,659,0.37,actual,omb-hist-fy2027
+1968,FY,800,General Government,Other functions,1757,0.99,actual,omb-hist-fy2027
+1968,FY,900,Net Interest,Net interest,11090,6.23,actual,omb-hist-fy2027
+1968,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-8045,-4.52,actual,omb-hist-fy2027
+1969,FY,050,National Defense,National defense,82497,44.92,actual,omb-hist-fy2027
+1969,FY,150,International Affairs,Other functions,4600,2.5,actual,omb-hist-fy2027
+1969,FY,250,"General Science, Space, and Technology",Other functions,5020,2.73,actual,omb-hist-fy2027
+1969,FY,270,Energy,Physical resources,1010,0.55,actual,omb-hist-fy2027
+1969,FY,300,Natural Resources and Environment,Physical resources,2900,1.58,actual,omb-hist-fy2027
+1969,FY,350,Agriculture,Other functions,5826,3.17,actual,omb-hist-fy2027
+1969,FY,370,Commerce and Housing Credit,Physical resources,-119,-0.06,actual,omb-hist-fy2027
+1969,FY,400,Transportation,Physical resources,6526,3.55,actual,omb-hist-fy2027
+1969,FY,450,Community and Regional Development,Physical resources,1552,0.85,actual,omb-hist-fy2027
+1969,FY,500,"Education, Training, Employment, and Social Services",Human resources,7548,4.11,actual,omb-hist-fy2027
+1969,FY,550,Health,Human resources,5162,2.81,actual,omb-hist-fy2027
+1969,FY,570,Medicare,Human resources,5695,3.1,actual,omb-hist-fy2027
+1969,FY,600,Income Security,Human resources,13066,7.12,actual,omb-hist-fy2027
+1969,FY,650,Social Security,Human resources,27298,14.86,actual,omb-hist-fy2027
+1969,FY,700,Veterans Benefits and Services,Human resources,7642,4.16,actual,omb-hist-fy2027
+1969,FY,750,Administration of Justice,Other functions,766,0.42,actual,omb-hist-fy2027
+1969,FY,800,General Government,Other functions,1939,1.06,actual,omb-hist-fy2027
+1969,FY,900,Net Interest,Net interest,12699,6.92,actual,omb-hist-fy2027
+1969,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-7986,-4.35,actual,omb-hist-fy2027
+1970,FY,050,National Defense,National defense,81692,41.75,actual,omb-hist-fy2027
+1970,FY,150,International Affairs,Other functions,4330,2.21,actual,omb-hist-fy2027
+1970,FY,250,"General Science, Space, and Technology",Other functions,4511,2.31,actual,omb-hist-fy2027
+1970,FY,270,Energy,Physical resources,997,0.51,actual,omb-hist-fy2027
+1970,FY,300,Natural Resources and Environment,Physical resources,3065,1.57,actual,omb-hist-fy2027
+1970,FY,350,Agriculture,Other functions,5166,2.64,actual,omb-hist-fy2027
+1970,FY,370,Commerce and Housing Credit,Physical resources,2112,1.08,actual,omb-hist-fy2027
+1970,FY,400,Transportation,Physical resources,7008,3.58,actual,omb-hist-fy2027
+1970,FY,450,Community and Regional Development,Physical resources,2392,1.22,actual,omb-hist-fy2027
+1970,FY,500,"Education, Training, Employment, and Social Services",Human resources,8634,4.41,actual,omb-hist-fy2027
+1970,FY,550,Health,Human resources,5907,3.02,actual,omb-hist-fy2027
+1970,FY,570,Medicare,Human resources,6213,3.18,actual,omb-hist-fy2027
+1970,FY,600,Income Security,Human resources,15645,8,actual,omb-hist-fy2027
+1970,FY,650,Social Security,Human resources,30270,15.47,actual,omb-hist-fy2027
+1970,FY,700,Veterans Benefits and Services,Human resources,8679,4.44,actual,omb-hist-fy2027
+1970,FY,750,Administration of Justice,Other functions,959,0.49,actual,omb-hist-fy2027
+1970,FY,800,General Government,Other functions,2320,1.19,actual,omb-hist-fy2027
+1970,FY,900,Net Interest,Net interest,14380,7.35,actual,omb-hist-fy2027
+1970,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-8632,-4.41,actual,omb-hist-fy2027
+1971,FY,050,National Defense,National defense,78872,37.53,actual,omb-hist-fy2027
+1971,FY,150,International Affairs,Other functions,4159,1.98,actual,omb-hist-fy2027
+1971,FY,250,"General Science, Space, and Technology",Other functions,4182,1.99,actual,omb-hist-fy2027
+1971,FY,270,Energy,Physical resources,1035,0.49,actual,omb-hist-fy2027
+1971,FY,300,Natural Resources and Environment,Physical resources,3915,1.86,actual,omb-hist-fy2027
+1971,FY,350,Agriculture,Other functions,4290,2.04,actual,omb-hist-fy2027
+1971,FY,370,Commerce and Housing Credit,Physical resources,2366,1.13,actual,omb-hist-fy2027
+1971,FY,400,Transportation,Physical resources,8052,3.83,actual,omb-hist-fy2027
+1971,FY,450,Community and Regional Development,Physical resources,2917,1.39,actual,omb-hist-fy2027
+1971,FY,500,"Education, Training, Employment, and Social Services",Human resources,9849,4.69,actual,omb-hist-fy2027
+1971,FY,550,Health,Human resources,6843,3.26,actual,omb-hist-fy2027
+1971,FY,570,Medicare,Human resources,6622,3.15,actual,omb-hist-fy2027
+1971,FY,600,Income Security,Human resources,22936,10.91,actual,omb-hist-fy2027
+1971,FY,650,Social Security,Human resources,35872,17.07,actual,omb-hist-fy2027
+1971,FY,700,Veterans Benefits and Services,Human resources,9778,4.65,actual,omb-hist-fy2027
+1971,FY,750,Administration of Justice,Other functions,1307,0.62,actual,omb-hist-fy2027
+1971,FY,800,General Government,Other functions,2442,1.16,actual,omb-hist-fy2027
+1971,FY,900,Net Interest,Net interest,14841,7.06,actual,omb-hist-fy2027
+1971,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-10107,-4.81,actual,omb-hist-fy2027
+1972,FY,050,National Defense,National defense,79174,34.32,actual,omb-hist-fy2027
+1972,FY,150,International Affairs,Other functions,4781,2.07,actual,omb-hist-fy2027
+1972,FY,250,"General Science, Space, and Technology",Other functions,4175,1.81,actual,omb-hist-fy2027
+1972,FY,270,Energy,Physical resources,1296,0.56,actual,omb-hist-fy2027
+1972,FY,300,Natural Resources and Environment,Physical resources,4241,1.84,actual,omb-hist-fy2027
+1972,FY,350,Agriculture,Other functions,5227,2.27,actual,omb-hist-fy2027
+1972,FY,370,Commerce and Housing Credit,Physical resources,2222,0.96,actual,omb-hist-fy2027
+1972,FY,400,Transportation,Physical resources,8392,3.64,actual,omb-hist-fy2027
+1972,FY,450,Community and Regional Development,Physical resources,3423,1.48,actual,omb-hist-fy2027
+1972,FY,500,"Education, Training, Employment, and Social Services",Human resources,12529,5.43,actual,omb-hist-fy2027
+1972,FY,550,Health,Human resources,8674,3.76,actual,omb-hist-fy2027
+1972,FY,570,Medicare,Human resources,7479,3.24,actual,omb-hist-fy2027
+1972,FY,600,Income Security,Human resources,27638,11.98,actual,omb-hist-fy2027
+1972,FY,650,Social Security,Human resources,40157,17.41,actual,omb-hist-fy2027
+1972,FY,700,Veterans Benefits and Services,Human resources,10732,4.65,actual,omb-hist-fy2027
+1972,FY,750,Administration of Justice,Other functions,1684,0.73,actual,omb-hist-fy2027
+1972,FY,800,General Government,Other functions,2960,1.28,actual,omb-hist-fy2027
+1972,FY,900,Net Interest,Net interest,15478,6.71,actual,omb-hist-fy2027
+1972,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-9583,-4.15,actual,omb-hist-fy2027
+1973,FY,050,National Defense,National defense,76681,31.21,actual,omb-hist-fy2027
+1973,FY,150,International Affairs,Other functions,4149,1.69,actual,omb-hist-fy2027
+1973,FY,250,"General Science, Space, and Technology",Other functions,4032,1.64,actual,omb-hist-fy2027
+1973,FY,270,Energy,Physical resources,1237,0.5,actual,omb-hist-fy2027
+1973,FY,300,Natural Resources and Environment,Physical resources,4775,1.94,actual,omb-hist-fy2027
+1973,FY,350,Agriculture,Other functions,4821,1.96,actual,omb-hist-fy2027
+1973,FY,370,Commerce and Housing Credit,Physical resources,931,0.38,actual,omb-hist-fy2027
+1973,FY,400,Transportation,Physical resources,9066,3.69,actual,omb-hist-fy2027
+1973,FY,450,Community and Regional Development,Physical resources,4605,1.87,actual,omb-hist-fy2027
+1973,FY,500,"Education, Training, Employment, and Social Services",Human resources,12744,5.19,actual,omb-hist-fy2027
+1973,FY,550,Health,Human resources,9356,3.81,actual,omb-hist-fy2027
+1973,FY,570,Medicare,Human resources,8052,3.28,actual,omb-hist-fy2027
+1973,FY,600,Income Security,Human resources,28265,11.5,actual,omb-hist-fy2027
+1973,FY,650,Social Security,Human resources,49090,19.98,actual,omb-hist-fy2027
+1973,FY,700,Veterans Benefits and Services,Human resources,12015,4.89,actual,omb-hist-fy2027
+1973,FY,750,Administration of Justice,Other functions,2174,0.88,actual,omb-hist-fy2027
+1973,FY,800,General Government,Other functions,9774,3.98,actual,omb-hist-fy2027
+1973,FY,900,Net Interest,Net interest,17349,7.06,actual,omb-hist-fy2027
+1973,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-13409,-5.46,actual,omb-hist-fy2027
+1974,FY,050,National Defense,National defense,79347,29.46,actual,omb-hist-fy2027
+1974,FY,150,International Affairs,Other functions,5710,2.12,actual,omb-hist-fy2027
+1974,FY,250,"General Science, Space, and Technology",Other functions,3980,1.48,actual,omb-hist-fy2027
+1974,FY,270,Energy,Physical resources,1303,0.48,actual,omb-hist-fy2027
+1974,FY,300,Natural Resources and Environment,Physical resources,5697,2.12,actual,omb-hist-fy2027
+1974,FY,350,Agriculture,Other functions,2194,0.81,actual,omb-hist-fy2027
+1974,FY,370,Commerce and Housing Credit,Physical resources,4705,1.75,actual,omb-hist-fy2027
+1974,FY,400,Transportation,Physical resources,9172,3.41,actual,omb-hist-fy2027
+1974,FY,450,Community and Regional Development,Physical resources,4229,1.57,actual,omb-hist-fy2027
+1974,FY,500,"Education, Training, Employment, and Social Services",Human resources,12455,4.62,actual,omb-hist-fy2027
+1974,FY,550,Health,Human resources,10733,3.98,actual,omb-hist-fy2027
+1974,FY,570,Medicare,Human resources,9639,3.58,actual,omb-hist-fy2027
+1974,FY,600,Income Security,Human resources,33700,12.51,actual,omb-hist-fy2027
+1974,FY,650,Social Security,Human resources,55867,20.74,actual,omb-hist-fy2027
+1974,FY,700,Veterans Benefits and Services,Human resources,13388,4.97,actual,omb-hist-fy2027
+1974,FY,750,Administration of Justice,Other functions,2505,0.93,actual,omb-hist-fy2027
+1974,FY,800,General Government,Other functions,10032,3.72,actual,omb-hist-fy2027
+1974,FY,900,Net Interest,Net interest,21449,7.96,actual,omb-hist-fy2027
+1974,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-16749,-6.22,actual,omb-hist-fy2027
+1975,FY,050,National Defense,National defense,86509,26.03,actual,omb-hist-fy2027
+1975,FY,150,International Affairs,Other functions,7097,2.14,actual,omb-hist-fy2027
+1975,FY,250,"General Science, Space, and Technology",Other functions,3991,1.2,actual,omb-hist-fy2027
+1975,FY,270,Energy,Physical resources,2916,0.88,actual,omb-hist-fy2027
+1975,FY,300,Natural Resources and Environment,Physical resources,7346,2.21,actual,omb-hist-fy2027
+1975,FY,350,Agriculture,Other functions,2997,0.9,actual,omb-hist-fy2027
+1975,FY,370,Commerce and Housing Credit,Physical resources,9947,2.99,actual,omb-hist-fy2027
+1975,FY,400,Transportation,Physical resources,10918,3.29,actual,omb-hist-fy2027
+1975,FY,450,Community and Regional Development,Physical resources,4322,1.3,actual,omb-hist-fy2027
+1975,FY,500,"Education, Training, Employment, and Social Services",Human resources,16022,4.82,actual,omb-hist-fy2027
+1975,FY,550,Health,Human resources,12930,3.89,actual,omb-hist-fy2027
+1975,FY,570,Medicare,Human resources,12875,3.87,actual,omb-hist-fy2027
+1975,FY,600,Income Security,Human resources,50161,15.09,actual,omb-hist-fy2027
+1975,FY,650,Social Security,Human resources,64658,19.46,actual,omb-hist-fy2027
+1975,FY,700,Veterans Benefits and Services,Human resources,16599,4.99,actual,omb-hist-fy2027
+1975,FY,750,Administration of Justice,Other functions,3028,0.91,actual,omb-hist-fy2027
+1975,FY,800,General Government,Other functions,10374,3.12,actual,omb-hist-fy2027
+1975,FY,900,Net Interest,Net interest,23244,6.99,actual,omb-hist-fy2027
+1975,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-13602,-4.09,actual,omb-hist-fy2027
+1976,FY,050,National Defense,National defense,89619,24.1,actual,omb-hist-fy2027
+1976,FY,150,International Affairs,Other functions,6433,1.73,actual,omb-hist-fy2027
+1976,FY,250,"General Science, Space, and Technology",Other functions,4373,1.18,actual,omb-hist-fy2027
+1976,FY,270,Energy,Physical resources,4204,1.13,actual,omb-hist-fy2027
+1976,FY,300,Natural Resources and Environment,Physical resources,8184,2.2,actual,omb-hist-fy2027
+1976,FY,350,Agriculture,Other functions,3109,0.84,actual,omb-hist-fy2027
+1976,FY,370,Commerce and Housing Credit,Physical resources,7619,2.05,actual,omb-hist-fy2027
+1976,FY,400,Transportation,Physical resources,13739,3.7,actual,omb-hist-fy2027
+1976,FY,450,Community and Regional Development,Physical resources,5442,1.46,actual,omb-hist-fy2027
+1976,FY,500,"Education, Training, Employment, and Social Services",Human resources,18910,5.09,actual,omb-hist-fy2027
+1976,FY,550,Health,Human resources,15734,4.23,actual,omb-hist-fy2027
+1976,FY,570,Medicare,Human resources,15834,4.26,actual,omb-hist-fy2027
+1976,FY,600,Income Security,Human resources,60784,16.35,actual,omb-hist-fy2027
+1976,FY,650,Social Security,Human resources,73899,19.88,actual,omb-hist-fy2027
+1976,FY,700,Veterans Benefits and Services,Human resources,18433,4.96,actual,omb-hist-fy2027
+1976,FY,750,Administration of Justice,Other functions,3430,0.92,actual,omb-hist-fy2027
+1976,FY,800,General Government,Other functions,9706,2.61,actual,omb-hist-fy2027
+1976,FY,900,Net Interest,Net interest,26727,7.19,actual,omb-hist-fy2027
+1976,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-14386,-3.87,actual,omb-hist-fy2027
+1976,TQ,050,National Defense,National defense,22269,23.2,actual,omb-hist-fy2027
+1976,TQ,150,International Affairs,Other functions,2458,2.56,actual,omb-hist-fy2027
+1976,TQ,250,"General Science, Space, and Technology",Other functions,1162,1.21,actual,omb-hist-fy2027
+1976,TQ,270,Energy,Physical resources,1129,1.18,actual,omb-hist-fy2027
+1976,TQ,300,Natural Resources and Environment,Physical resources,2524,2.63,actual,omb-hist-fy2027
+1976,TQ,350,Agriculture,Other functions,972,1.01,actual,omb-hist-fy2027
+1976,TQ,370,Commerce and Housing Credit,Physical resources,931,0.97,actual,omb-hist-fy2027
+1976,TQ,400,Transportation,Physical resources,3358,3.5,actual,omb-hist-fy2027
+1976,TQ,450,Community and Regional Development,Physical resources,1569,1.63,actual,omb-hist-fy2027
+1976,TQ,500,"Education, Training, Employment, and Social Services",Human resources,5169,5.39,actual,omb-hist-fy2027
+1976,TQ,550,Health,Human resources,3924,4.09,actual,omb-hist-fy2027
+1976,TQ,570,Medicare,Human resources,4264,4.44,actual,omb-hist-fy2027
+1976,TQ,600,Income Security,Human resources,14981,15.61,actual,omb-hist-fy2027
+1976,TQ,650,Social Security,Human resources,19763,20.59,actual,omb-hist-fy2027
+1976,TQ,700,Veterans Benefits and Services,Human resources,3963,4.13,actual,omb-hist-fy2027
+1976,TQ,750,Administration of Justice,Other functions,918,0.96,actual,omb-hist-fy2027
+1976,TQ,800,General Government,Other functions,3878,4.04,actual,omb-hist-fy2027
+1976,TQ,900,Net Interest,Net interest,6949,7.24,actual,omb-hist-fy2027
+1976,TQ,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-4206,-4.38,actual,omb-hist-fy2027
+1977,FY,050,National Defense,National defense,97241,23.76,actual,omb-hist-fy2027
+1977,FY,150,International Affairs,Other functions,6353,1.55,actual,omb-hist-fy2027
+1977,FY,250,"General Science, Space, and Technology",Other functions,4736,1.16,actual,omb-hist-fy2027
+1977,FY,270,Energy,Physical resources,5770,1.41,actual,omb-hist-fy2027
+1977,FY,300,Natural Resources and Environment,Physical resources,10032,2.45,actual,omb-hist-fy2027
+1977,FY,350,Agriculture,Other functions,6734,1.65,actual,omb-hist-fy2027
+1977,FY,370,Commerce and Housing Credit,Physical resources,3093,0.76,actual,omb-hist-fy2027
+1977,FY,400,Transportation,Physical resources,14829,3.62,actual,omb-hist-fy2027
+1977,FY,450,Community and Regional Development,Physical resources,7021,1.72,actual,omb-hist-fy2027
+1977,FY,500,"Education, Training, Employment, and Social Services",Human resources,21104,5.16,actual,omb-hist-fy2027
+1977,FY,550,Health,Human resources,17302,4.23,actual,omb-hist-fy2027
+1977,FY,570,Medicare,Human resources,19345,4.73,actual,omb-hist-fy2027
+1977,FY,600,Income Security,Human resources,61045,14.92,actual,omb-hist-fy2027
+1977,FY,650,Social Security,Human resources,85061,20.79,actual,omb-hist-fy2027
+1977,FY,700,Veterans Benefits and Services,Human resources,18038,4.41,actual,omb-hist-fy2027
+1977,FY,750,Administration of Justice,Other functions,3701,0.9,actual,omb-hist-fy2027
+1977,FY,800,General Government,Other functions,12791,3.13,actual,omb-hist-fy2027
+1977,FY,900,Net Interest,Net interest,29901,7.31,actual,omb-hist-fy2027
+1977,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-14879,-3.64,actual,omb-hist-fy2027
+1978,FY,050,National Defense,National defense,104495,22.78,actual,omb-hist-fy2027
+1978,FY,150,International Affairs,Other functions,7482,1.63,actual,omb-hist-fy2027
+1978,FY,250,"General Science, Space, and Technology",Other functions,4926,1.07,actual,omb-hist-fy2027
+1978,FY,270,Energy,Physical resources,7991,1.74,actual,omb-hist-fy2027
+1978,FY,300,Natural Resources and Environment,Physical resources,10983,2.39,actual,omb-hist-fy2027
+1978,FY,350,Agriculture,Other functions,11301,2.46,actual,omb-hist-fy2027
+1978,FY,370,Commerce and Housing Credit,Physical resources,6254,1.36,actual,omb-hist-fy2027
+1978,FY,400,Transportation,Physical resources,15521,3.38,actual,omb-hist-fy2027
+1978,FY,450,Community and Regional Development,Physical resources,11841,2.58,actual,omb-hist-fy2027
+1978,FY,500,"Education, Training, Employment, and Social Services",Human resources,26706,5.82,actual,omb-hist-fy2027
+1978,FY,550,Health,Human resources,18524,4.04,actual,omb-hist-fy2027
+1978,FY,570,Medicare,Human resources,22768,4.96,actual,omb-hist-fy2027
+1978,FY,600,Income Security,Human resources,61492,13.4,actual,omb-hist-fy2027
+1978,FY,650,Social Security,Human resources,93861,20.46,actual,omb-hist-fy2027
+1978,FY,700,Veterans Benefits and Services,Human resources,18978,4.14,actual,omb-hist-fy2027
+1978,FY,750,Administration of Justice,Other functions,3923,0.86,actual,omb-hist-fy2027
+1978,FY,800,General Government,Other functions,11961,2.61,actual,omb-hist-fy2027
+1978,FY,900,Net Interest,Net interest,35458,7.73,actual,omb-hist-fy2027
+1978,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-15720,-3.43,actual,omb-hist-fy2027
+1979,FY,050,National Defense,National defense,116342,23.08,actual,omb-hist-fy2027
+1979,FY,150,International Affairs,Other functions,7459,1.48,actual,omb-hist-fy2027
+1979,FY,250,"General Science, Space, and Technology",Other functions,5234,1.04,actual,omb-hist-fy2027
+1979,FY,270,Energy,Physical resources,9179,1.82,actual,omb-hist-fy2027
+1979,FY,300,Natural Resources and Environment,Physical resources,12135,2.41,actual,omb-hist-fy2027
+1979,FY,350,Agriculture,Other functions,11176,2.22,actual,omb-hist-fy2027
+1979,FY,370,Commerce and Housing Credit,Physical resources,4686,0.93,actual,omb-hist-fy2027
+1979,FY,400,Transportation,Physical resources,18079,3.59,actual,omb-hist-fy2027
+1979,FY,450,Community and Regional Development,Physical resources,10480,2.08,actual,omb-hist-fy2027
+1979,FY,500,"Education, Training, Employment, and Social Services",Human resources,30218,6,actual,omb-hist-fy2027
+1979,FY,550,Health,Human resources,20494,4.07,actual,omb-hist-fy2027
+1979,FY,570,Medicare,Human resources,26495,5.26,actual,omb-hist-fy2027
+1979,FY,600,Income Security,Human resources,66364,13.17,actual,omb-hist-fy2027
+1979,FY,650,Social Security,Human resources,104073,20.65,actual,omb-hist-fy2027
+1979,FY,700,Veterans Benefits and Services,Human resources,19931,3.95,actual,omb-hist-fy2027
+1979,FY,750,Administration of Justice,Other functions,4286,0.85,actual,omb-hist-fy2027
+1979,FY,800,General Government,Other functions,12241,2.43,actual,omb-hist-fy2027
+1979,FY,900,Net Interest,Net interest,42633,8.46,actual,omb-hist-fy2027
+1979,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-17476,-3.47,actual,omb-hist-fy2027
+1980,FY,050,National Defense,National defense,133995,22.67,actual,omb-hist-fy2027
+1980,FY,150,International Affairs,Other functions,12714,2.15,actual,omb-hist-fy2027
+1980,FY,250,"General Science, Space, and Technology",Other functions,5831,0.99,actual,omb-hist-fy2027
+1980,FY,270,Energy,Physical resources,10156,1.72,actual,omb-hist-fy2027
+1980,FY,300,Natural Resources and Environment,Physical resources,13858,2.35,actual,omb-hist-fy2027
+1980,FY,350,Agriculture,Other functions,8774,1.48,actual,omb-hist-fy2027
+1980,FY,370,Commerce and Housing Credit,Physical resources,9390,1.59,actual,omb-hist-fy2027
+1980,FY,400,Transportation,Physical resources,21329,3.61,actual,omb-hist-fy2027
+1980,FY,450,Community and Regional Development,Physical resources,11252,1.9,actual,omb-hist-fy2027
+1980,FY,500,"Education, Training, Employment, and Social Services",Human resources,31835,5.39,actual,omb-hist-fy2027
+1980,FY,550,Health,Human resources,23169,3.92,actual,omb-hist-fy2027
+1980,FY,570,Medicare,Human resources,32090,5.43,actual,omb-hist-fy2027
+1980,FY,600,Income Security,Human resources,86548,14.65,actual,omb-hist-fy2027
+1980,FY,650,Social Security,Human resources,118547,20.06,actual,omb-hist-fy2027
+1980,FY,700,Veterans Benefits and Services,Human resources,21185,3.58,actual,omb-hist-fy2027
+1980,FY,750,Administration of Justice,Other functions,4702,0.8,actual,omb-hist-fy2027
+1980,FY,800,General Government,Other functions,12975,2.2,actual,omb-hist-fy2027
+1980,FY,900,Net Interest,Net interest,52533,8.89,actual,omb-hist-fy2027
+1980,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-19942,-3.37,actual,omb-hist-fy2027
+1981,FY,050,National Defense,National defense,157513,23.22,actual,omb-hist-fy2027
+1981,FY,150,International Affairs,Other functions,13104,1.93,actual,omb-hist-fy2027
+1981,FY,250,"General Science, Space, and Technology",Other functions,6468,0.95,actual,omb-hist-fy2027
+1981,FY,270,Energy,Physical resources,15166,2.24,actual,omb-hist-fy2027
+1981,FY,300,Natural Resources and Environment,Physical resources,13568,2,actual,omb-hist-fy2027
+1981,FY,350,Agriculture,Other functions,11241,1.66,actual,omb-hist-fy2027
+1981,FY,370,Commerce and Housing Credit,Physical resources,8206,1.21,actual,omb-hist-fy2027
+1981,FY,400,Transportation,Physical resources,23379,3.45,actual,omb-hist-fy2027
+1981,FY,450,Community and Regional Development,Physical resources,10568,1.56,actual,omb-hist-fy2027
+1981,FY,500,"Education, Training, Employment, and Social Services",Human resources,33146,4.89,actual,omb-hist-fy2027
+1981,FY,550,Health,Human resources,26866,3.96,actual,omb-hist-fy2027
+1981,FY,570,Medicare,Human resources,39149,5.77,actual,omb-hist-fy2027
+1981,FY,600,Income Security,Human resources,100286,14.79,actual,omb-hist-fy2027
+1981,FY,650,Social Security,Human resources,139584,20.58,actual,omb-hist-fy2027
+1981,FY,700,Veterans Benefits and Services,Human resources,22991,3.39,actual,omb-hist-fy2027
+1981,FY,750,Administration of Justice,Other functions,4908,0.72,actual,omb-hist-fy2027
+1981,FY,800,General Government,Other functions,11373,1.68,actual,omb-hist-fy2027
+1981,FY,900,Net Interest,Net interest,68766,10.14,actual,omb-hist-fy2027
+1981,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-28041,-4.13,actual,omb-hist-fy2027
+1982,FY,050,National Defense,National defense,185309,24.85,actual,omb-hist-fy2027
+1982,FY,150,International Affairs,Other functions,12300,1.65,actual,omb-hist-fy2027
+1982,FY,250,"General Science, Space, and Technology",Other functions,7199,0.97,actual,omb-hist-fy2027
+1982,FY,270,Energy,Physical resources,13527,1.81,actual,omb-hist-fy2027
+1982,FY,300,Natural Resources and Environment,Physical resources,12998,1.74,actual,omb-hist-fy2027
+1982,FY,350,Agriculture,Other functions,15866,2.13,actual,omb-hist-fy2027
+1982,FY,370,Commerce and Housing Credit,Physical resources,6256,0.84,actual,omb-hist-fy2027
+1982,FY,400,Transportation,Physical resources,20625,2.77,actual,omb-hist-fy2027
+1982,FY,450,Community and Regional Development,Physical resources,8347,1.12,actual,omb-hist-fy2027
+1982,FY,500,"Education, Training, Employment, and Social Services",Human resources,26609,3.57,actual,omb-hist-fy2027
+1982,FY,550,Health,Human resources,27445,3.68,actual,omb-hist-fy2027
+1982,FY,570,Medicare,Human resources,46567,6.24,actual,omb-hist-fy2027
+1982,FY,600,Income Security,Human resources,108138,14.5,actual,omb-hist-fy2027
+1982,FY,650,Social Security,Human resources,155964,20.91,actual,omb-hist-fy2027
+1982,FY,700,Veterans Benefits and Services,Human resources,23958,3.21,actual,omb-hist-fy2027
+1982,FY,750,Administration of Justice,Other functions,4842,0.65,actual,omb-hist-fy2027
+1982,FY,800,General Government,Other functions,10861,1.46,actual,omb-hist-fy2027
+1982,FY,900,Net Interest,Net interest,85032,11.4,actual,omb-hist-fy2027
+1982,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-26099,-3.5,actual,omb-hist-fy2027
+1983,FY,050,National Defense,National defense,209903,25.97,actual,omb-hist-fy2027
+1983,FY,150,International Affairs,Other functions,11848,1.47,actual,omb-hist-fy2027
+1983,FY,250,"General Science, Space, and Technology",Other functions,7934,0.98,actual,omb-hist-fy2027
+1983,FY,270,Energy,Physical resources,9353,1.16,actual,omb-hist-fy2027
+1983,FY,300,Natural Resources and Environment,Physical resources,12672,1.57,actual,omb-hist-fy2027
+1983,FY,350,Agriculture,Other functions,22807,2.82,actual,omb-hist-fy2027
+1983,FY,370,Commerce and Housing Credit,Physical resources,6681,0.83,actual,omb-hist-fy2027
+1983,FY,400,Transportation,Physical resources,21334,2.64,actual,omb-hist-fy2027
+1983,FY,450,Community and Regional Development,Physical resources,7564,0.94,actual,omb-hist-fy2027
+1983,FY,500,"Education, Training, Employment, and Social Services",Human resources,26192,3.24,actual,omb-hist-fy2027
+1983,FY,550,Health,Human resources,28643,3.54,actual,omb-hist-fy2027
+1983,FY,570,Medicare,Human resources,52588,6.51,actual,omb-hist-fy2027
+1983,FY,600,Income Security,Human resources,123018,15.22,actual,omb-hist-fy2027
+1983,FY,650,Social Security,Human resources,170724,21.12,actual,omb-hist-fy2027
+1983,FY,700,Veterans Benefits and Services,Human resources,24846,3.07,actual,omb-hist-fy2027
+1983,FY,750,Administration of Justice,Other functions,5246,0.65,actual,omb-hist-fy2027
+1983,FY,800,General Government,Other functions,11181,1.38,actual,omb-hist-fy2027
+1983,FY,900,Net Interest,Net interest,89808,11.11,actual,omb-hist-fy2027
+1983,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-33976,-4.2,actual,omb-hist-fy2027
+1984,FY,050,National Defense,National defense,227411,26.7,actual,omb-hist-fy2027
+1984,FY,150,International Affairs,Other functions,15869,1.86,actual,omb-hist-fy2027
+1984,FY,250,"General Science, Space, and Technology",Other functions,8311,0.98,actual,omb-hist-fy2027
+1984,FY,270,Energy,Physical resources,7073,0.83,actual,omb-hist-fy2027
+1984,FY,300,Natural Resources and Environment,Physical resources,12586,1.48,actual,omb-hist-fy2027
+1984,FY,350,Agriculture,Other functions,13477,1.58,actual,omb-hist-fy2027
+1984,FY,370,Commerce and Housing Credit,Physical resources,6959,0.82,actual,omb-hist-fy2027
+1984,FY,400,Transportation,Physical resources,23669,2.78,actual,omb-hist-fy2027
+1984,FY,450,Community and Regional Development,Physical resources,7673,0.9,actual,omb-hist-fy2027
+1984,FY,500,"Education, Training, Employment, and Social Services",Human resources,26913,3.16,actual,omb-hist-fy2027
+1984,FY,550,Health,Human resources,30420,3.57,actual,omb-hist-fy2027
+1984,FY,570,Medicare,Human resources,57540,6.76,actual,omb-hist-fy2027
+1984,FY,600,Income Security,Human resources,113378,13.31,actual,omb-hist-fy2027
+1984,FY,650,Social Security,Human resources,178223,20.92,actual,omb-hist-fy2027
+1984,FY,700,Veterans Benefits and Services,Human resources,25601,3.01,actual,omb-hist-fy2027
+1984,FY,750,Administration of Justice,Other functions,5811,0.68,actual,omb-hist-fy2027
+1984,FY,800,General Government,Other functions,11746,1.38,actual,omb-hist-fy2027
+1984,FY,900,Net Interest,Net interest,111102,13.04,actual,omb-hist-fy2027
+1984,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-31957,-3.75,actual,omb-hist-fy2027
+1985,FY,050,National Defense,National defense,252743,26.71,actual,omb-hist-fy2027
+1985,FY,150,International Affairs,Other functions,16169,1.71,actual,omb-hist-fy2027
+1985,FY,250,"General Science, Space, and Technology",Other functions,8622,0.91,actual,omb-hist-fy2027
+1985,FY,270,Energy,Physical resources,5608,0.59,actual,omb-hist-fy2027
+1985,FY,300,Natural Resources and Environment,Physical resources,13345,1.41,actual,omb-hist-fy2027
+1985,FY,350,Agriculture,Other functions,25427,2.69,actual,omb-hist-fy2027
+1985,FY,370,Commerce and Housing Credit,Physical resources,4337,0.46,actual,omb-hist-fy2027
+1985,FY,400,Transportation,Physical resources,25838,2.73,actual,omb-hist-fy2027
+1985,FY,450,Community and Regional Development,Physical resources,7676,0.81,actual,omb-hist-fy2027
+1985,FY,500,"Education, Training, Employment, and Social Services",Human resources,28584,3.02,actual,omb-hist-fy2027
+1985,FY,550,Health,Human resources,33546,3.54,actual,omb-hist-fy2027
+1985,FY,570,Medicare,Human resources,65822,6.96,actual,omb-hist-fy2027
+1985,FY,600,Income Security,Human resources,129002,13.63,actual,omb-hist-fy2027
+1985,FY,650,Social Security,Human resources,188623,19.93,actual,omb-hist-fy2027
+1985,FY,700,Veterans Benefits and Services,Human resources,26281,2.78,actual,omb-hist-fy2027
+1985,FY,750,Administration of Justice,Other functions,6426,0.68,actual,omb-hist-fy2027
+1985,FY,800,General Government,Other functions,11515,1.22,actual,omb-hist-fy2027
+1985,FY,900,Net Interest,Net interest,129478,13.68,actual,omb-hist-fy2027
+1985,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-32698,-3.46,actual,omb-hist-fy2027
+1986,FY,050,National Defense,National defense,273373,27.6,actual,omb-hist-fy2027
+1986,FY,150,International Affairs,Other functions,14146,1.43,actual,omb-hist-fy2027
+1986,FY,250,"General Science, Space, and Technology",Other functions,8962,0.9,actual,omb-hist-fy2027
+1986,FY,270,Energy,Physical resources,4690,0.47,actual,omb-hist-fy2027
+1986,FY,300,Natural Resources and Environment,Physical resources,13628,1.38,actual,omb-hist-fy2027
+1986,FY,350,Agriculture,Other functions,31319,3.16,actual,omb-hist-fy2027
+1986,FY,370,Commerce and Housing Credit,Physical resources,5058,0.51,actual,omb-hist-fy2027
+1986,FY,400,Transportation,Physical resources,28113,2.84,actual,omb-hist-fy2027
+1986,FY,450,Community and Regional Development,Physical resources,7233,0.73,actual,omb-hist-fy2027
+1986,FY,500,"Education, Training, Employment, and Social Services",Human resources,29771,3.01,actual,omb-hist-fy2027
+1986,FY,550,Health,Human resources,35935,3.63,actual,omb-hist-fy2027
+1986,FY,570,Medicare,Human resources,70164,7.08,actual,omb-hist-fy2027
+1986,FY,600,Income Security,Human resources,120656,12.18,actual,omb-hist-fy2027
+1986,FY,650,Social Security,Human resources,198756,20.07,actual,omb-hist-fy2027
+1986,FY,700,Veterans Benefits and Services,Human resources,26343,2.66,actual,omb-hist-fy2027
+1986,FY,750,Administration of Justice,Other functions,6735,0.68,actual,omb-hist-fy2027
+1986,FY,800,General Government,Other functions,12491,1.26,actual,omb-hist-fy2027
+1986,FY,900,Net Interest,Net interest,136017,13.73,actual,omb-hist-fy2027
+1986,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-33007,-3.33,actual,omb-hist-fy2027
+1987,FY,050,National Defense,National defense,281996,28.09,actual,omb-hist-fy2027
+1987,FY,150,International Affairs,Other functions,11645,1.16,actual,omb-hist-fy2027
+1987,FY,250,"General Science, Space, and Technology",Other functions,9200,0.92,actual,omb-hist-fy2027
+1987,FY,270,Energy,Physical resources,4072,0.41,actual,omb-hist-fy2027
+1987,FY,300,Natural Resources and Environment,Physical resources,13355,1.33,actual,omb-hist-fy2027
+1987,FY,350,Agriculture,Other functions,26466,2.64,actual,omb-hist-fy2027
+1987,FY,370,Commerce and Housing Credit,Physical resources,6434,0.64,actual,omb-hist-fy2027
+1987,FY,400,Transportation,Physical resources,26222,2.61,actual,omb-hist-fy2027
+1987,FY,450,Community and Regional Development,Physical resources,5049,0.5,actual,omb-hist-fy2027
+1987,FY,500,"Education, Training, Employment, and Social Services",Human resources,28915,2.88,actual,omb-hist-fy2027
+1987,FY,550,Health,Human resources,39967,3.98,actual,omb-hist-fy2027
+1987,FY,570,Medicare,Human resources,75120,7.48,actual,omb-hist-fy2027
+1987,FY,600,Income Security,Human resources,124105,12.36,actual,omb-hist-fy2027
+1987,FY,650,Social Security,Human resources,207352,20.65,actual,omb-hist-fy2027
+1987,FY,700,Veterans Benefits and Services,Human resources,26761,2.67,actual,omb-hist-fy2027
+1987,FY,750,Administration of Justice,Other functions,7715,0.77,actual,omb-hist-fy2027
+1987,FY,800,General Government,Other functions,7487,0.75,actual,omb-hist-fy2027
+1987,FY,900,Net Interest,Net interest,138611,13.81,actual,omb-hist-fy2027
+1987,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-36455,-3.63,actual,omb-hist-fy2027
+1988,FY,050,National Defense,National defense,290360,27.28,actual,omb-hist-fy2027
+1988,FY,150,International Affairs,Other functions,10466,0.98,actual,omb-hist-fy2027
+1988,FY,250,"General Science, Space, and Technology",Other functions,10820,1.02,actual,omb-hist-fy2027
+1988,FY,270,Energy,Physical resources,2296,0.22,actual,omb-hist-fy2027
+1988,FY,300,Natural Resources and Environment,Physical resources,14601,1.37,actual,omb-hist-fy2027
+1988,FY,350,Agriculture,Other functions,17088,1.61,actual,omb-hist-fy2027
+1988,FY,370,Commerce and Housing Credit,Physical resources,19163,1.8,actual,omb-hist-fy2027
+1988,FY,400,Transportation,Physical resources,27272,2.56,actual,omb-hist-fy2027
+1988,FY,450,Community and Regional Development,Physical resources,5293,0.5,actual,omb-hist-fy2027
+1988,FY,500,"Education, Training, Employment, and Social Services",Human resources,30939,2.91,actual,omb-hist-fy2027
+1988,FY,550,Health,Human resources,44471,4.18,actual,omb-hist-fy2027
+1988,FY,570,Medicare,Human resources,78878,7.41,actual,omb-hist-fy2027
+1988,FY,600,Income Security,Human resources,130387,12.25,actual,omb-hist-fy2027
+1988,FY,650,Social Security,Human resources,219341,20.61,actual,omb-hist-fy2027
+1988,FY,700,Veterans Benefits and Services,Human resources,29409,2.76,actual,omb-hist-fy2027
+1988,FY,750,Administration of Justice,Other functions,9397,0.88,actual,omb-hist-fy2027
+1988,FY,800,General Government,Other functions,9399,0.88,actual,omb-hist-fy2027
+1988,FY,900,Net Interest,Net interest,151803,14.26,actual,omb-hist-fy2027
+1988,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-36967,-3.47,actual,omb-hist-fy2027
+1989,FY,050,National Defense,National defense,303555,26.54,actual,omb-hist-fy2027
+1989,FY,150,International Affairs,Other functions,9583,0.84,actual,omb-hist-fy2027
+1989,FY,250,"General Science, Space, and Technology",Other functions,12821,1.12,actual,omb-hist-fy2027
+1989,FY,270,Energy,Physical resources,2705,0.24,actual,omb-hist-fy2027
+1989,FY,300,Natural Resources and Environment,Physical resources,16169,1.41,actual,omb-hist-fy2027
+1989,FY,350,Agriculture,Other functions,16698,1.46,actual,omb-hist-fy2027
+1989,FY,370,Commerce and Housing Credit,Physical resources,29709,2.6,actual,omb-hist-fy2027
+1989,FY,400,Transportation,Physical resources,27608,2.41,actual,omb-hist-fy2027
+1989,FY,450,Community and Regional Development,Physical resources,5362,0.47,actual,omb-hist-fy2027
+1989,FY,500,"Education, Training, Employment, and Social Services",Human resources,35314,3.09,actual,omb-hist-fy2027
+1989,FY,550,Health,Human resources,48390,4.23,actual,omb-hist-fy2027
+1989,FY,570,Medicare,Human resources,84964,7.43,actual,omb-hist-fy2027
+1989,FY,600,Income Security,Human resources,137554,12.03,actual,omb-hist-fy2027
+1989,FY,650,Social Security,Human resources,232542,20.33,actual,omb-hist-fy2027
+1989,FY,700,Veterans Benefits and Services,Human resources,30038,2.63,actual,omb-hist-fy2027
+1989,FY,750,Administration of Justice,Other functions,9644,0.84,actual,omb-hist-fy2027
+1989,FY,800,General Government,Other functions,9317,0.81,actual,omb-hist-fy2027
+1989,FY,900,Net Interest,Net interest,168981,14.77,actual,omb-hist-fy2027
+1989,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-37212,-3.25,actual,omb-hist-fy2027
+1990,FY,050,National Defense,National defense,299321,23.89,actual,omb-hist-fy2027
+1990,FY,150,International Affairs,Other functions,13758,1.1,actual,omb-hist-fy2027
+1990,FY,250,"General Science, Space, and Technology",Other functions,14426,1.15,actual,omb-hist-fy2027
+1990,FY,270,Energy,Physical resources,3341,0.27,actual,omb-hist-fy2027
+1990,FY,300,Natural Resources and Environment,Physical resources,17055,1.36,actual,omb-hist-fy2027
+1990,FY,350,Agriculture,Other functions,11637,0.93,actual,omb-hist-fy2027
+1990,FY,370,Commerce and Housing Credit,Physical resources,67599,5.4,actual,omb-hist-fy2027
+1990,FY,400,Transportation,Physical resources,29485,2.35,actual,omb-hist-fy2027
+1990,FY,450,Community and Regional Development,Physical resources,8531,0.68,actual,omb-hist-fy2027
+1990,FY,500,"Education, Training, Employment, and Social Services",Human resources,37167,2.97,actual,omb-hist-fy2027
+1990,FY,550,Health,Human resources,57700,4.6,actual,omb-hist-fy2027
+1990,FY,570,Medicare,Human resources,98102,7.83,actual,omb-hist-fy2027
+1990,FY,600,Income Security,Human resources,148783,11.87,actual,omb-hist-fy2027
+1990,FY,650,Social Security,Human resources,248623,19.84,actual,omb-hist-fy2027
+1990,FY,700,Veterans Benefits and Services,Human resources,29088,2.32,actual,omb-hist-fy2027
+1990,FY,750,Administration of Justice,Other functions,10185,0.81,actual,omb-hist-fy2027
+1990,FY,800,General Government,Other functions,10462,0.83,actual,omb-hist-fy2027
+1990,FY,900,Net Interest,Net interest,184347,14.71,actual,omb-hist-fy2027
+1990,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-36615,-2.92,actual,omb-hist-fy2027
+1991,FY,050,National Defense,National defense,273285,20.64,actual,omb-hist-fy2027
+1991,FY,150,International Affairs,Other functions,15846,1.2,actual,omb-hist-fy2027
+1991,FY,250,"General Science, Space, and Technology",Other functions,16092,1.22,actual,omb-hist-fy2027
+1991,FY,270,Energy,Physical resources,2436,0.18,actual,omb-hist-fy2027
+1991,FY,300,Natural Resources and Environment,Physical resources,18544,1.4,actual,omb-hist-fy2027
+1991,FY,350,Agriculture,Other functions,14886,1.12,actual,omb-hist-fy2027
+1991,FY,370,Commerce and Housing Credit,Physical resources,76270,5.76,actual,omb-hist-fy2027
+1991,FY,400,Transportation,Physical resources,31099,2.35,actual,omb-hist-fy2027
+1991,FY,450,Community and Regional Development,Physical resources,6810,0.51,actual,omb-hist-fy2027
+1991,FY,500,"Education, Training, Employment, and Social Services",Human resources,41260,3.12,actual,omb-hist-fy2027
+1991,FY,550,Health,Human resources,71139,5.37,actual,omb-hist-fy2027
+1991,FY,570,Medicare,Human resources,104489,7.89,actual,omb-hist-fy2027
+1991,FY,600,Income Security,Human resources,172589,13.03,actual,omb-hist-fy2027
+1991,FY,650,Social Security,Human resources,269014,20.31,actual,omb-hist-fy2027
+1991,FY,700,Veterans Benefits and Services,Human resources,31319,2.37,actual,omb-hist-fy2027
+1991,FY,750,Administration of Justice,Other functions,12486,0.94,actual,omb-hist-fy2027
+1991,FY,800,General Government,Other functions,11568,0.87,actual,omb-hist-fy2027
+1991,FY,900,Net Interest,Net interest,194448,14.68,actual,omb-hist-fy2027
+1991,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-39356,-2.97,actual,omb-hist-fy2027
+1992,FY,050,National Defense,National defense,298346,21.6,actual,omb-hist-fy2027
+1992,FY,150,International Affairs,Other functions,16090,1.16,actual,omb-hist-fy2027
+1992,FY,250,"General Science, Space, and Technology",Other functions,16389,1.19,actual,omb-hist-fy2027
+1992,FY,270,Energy,Physical resources,4499,0.33,actual,omb-hist-fy2027
+1992,FY,300,Natural Resources and Environment,Physical resources,20001,1.45,actual,omb-hist-fy2027
+1992,FY,350,Agriculture,Other functions,14922,1.08,actual,omb-hist-fy2027
+1992,FY,370,Commerce and Housing Credit,Physical resources,10918,0.79,actual,omb-hist-fy2027
+1992,FY,400,Transportation,Physical resources,33332,2.41,actual,omb-hist-fy2027
+1992,FY,450,Community and Regional Development,Physical resources,6836,0.49,actual,omb-hist-fy2027
+1992,FY,500,"Education, Training, Employment, and Social Services",Human resources,42807,3.1,actual,omb-hist-fy2027
+1992,FY,550,Health,Human resources,89415,6.47,actual,omb-hist-fy2027
+1992,FY,570,Medicare,Human resources,119024,8.62,actual,omb-hist-fy2027
+1992,FY,600,Income Security,Human resources,199657,14.45,actual,omb-hist-fy2027
+1992,FY,650,Social Security,Human resources,287584,20.82,actual,omb-hist-fy2027
+1992,FY,700,Veterans Benefits and Services,Human resources,34112,2.47,actual,omb-hist-fy2027
+1992,FY,750,Administration of Justice,Other functions,14650,1.06,actual,omb-hist-fy2027
+1992,FY,800,General Government,Other functions,12883,0.93,actual,omb-hist-fy2027
+1992,FY,900,Net Interest,Net interest,199344,14.43,actual,omb-hist-fy2027
+1992,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-39280,-2.84,actual,omb-hist-fy2027
+1993,FY,050,National Defense,National defense,291084,20.65,actual,omb-hist-fy2027
+1993,FY,150,International Affairs,Other functions,17218,1.22,actual,omb-hist-fy2027
+1993,FY,250,"General Science, Space, and Technology",Other functions,17006,1.21,actual,omb-hist-fy2027
+1993,FY,270,Energy,Physical resources,4319,0.31,actual,omb-hist-fy2027
+1993,FY,300,Natural Resources and Environment,Physical resources,20224,1.43,actual,omb-hist-fy2027
+1993,FY,350,Agriculture,Other functions,20081,1.42,actual,omb-hist-fy2027
+1993,FY,370,Commerce and Housing Credit,Physical resources,-21853,-1.55,actual,omb-hist-fy2027
+1993,FY,400,Transportation,Physical resources,35004,2.48,actual,omb-hist-fy2027
+1993,FY,450,Community and Regional Development,Physical resources,9146,0.65,actual,omb-hist-fy2027
+1993,FY,500,"Education, Training, Employment, and Social Services",Human resources,47455,3.37,actual,omb-hist-fy2027
+1993,FY,550,Health,Human resources,99321,7.05,actual,omb-hist-fy2027
+1993,FY,570,Medicare,Human resources,130552,9.26,actual,omb-hist-fy2027
+1993,FY,600,Income Security,Human resources,210088,14.91,actual,omb-hist-fy2027
+1993,FY,650,Social Security,Human resources,304585,21.61,actual,omb-hist-fy2027
+1993,FY,700,Veterans Benefits and Services,Human resources,35690,2.53,actual,omb-hist-fy2027
+1993,FY,750,Administration of Justice,Other functions,15193,1.08,actual,omb-hist-fy2027
+1993,FY,800,General Government,Other functions,12944,0.92,actual,omb-hist-fy2027
+1993,FY,900,Net Interest,Net interest,198713,14.1,actual,omb-hist-fy2027
+1993,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-37386,-2.65,actual,omb-hist-fy2027
+1994,FY,050,National Defense,National defense,281640,19.27,actual,omb-hist-fy2027
+1994,FY,150,International Affairs,Other functions,17067,1.17,actual,omb-hist-fy2027
+1994,FY,250,"General Science, Space, and Technology",Other functions,16189,1.11,actual,omb-hist-fy2027
+1994,FY,270,Energy,Physical resources,5218,0.36,actual,omb-hist-fy2027
+1994,FY,300,Natural Resources and Environment,Physical resources,21000,1.44,actual,omb-hist-fy2027
+1994,FY,350,Agriculture,Other functions,14795,1.01,actual,omb-hist-fy2027
+1994,FY,370,Commerce and Housing Credit,Physical resources,-4228,-0.29,actual,omb-hist-fy2027
+1994,FY,400,Transportation,Physical resources,38066,2.6,actual,omb-hist-fy2027
+1994,FY,450,Community and Regional Development,Physical resources,10620,0.73,actual,omb-hist-fy2027
+1994,FY,500,"Education, Training, Employment, and Social Services",Human resources,43337,2.96,actual,omb-hist-fy2027
+1994,FY,550,Health,Human resources,107051,7.32,actual,omb-hist-fy2027
+1994,FY,570,Medicare,Human resources,144747,9.9,actual,omb-hist-fy2027
+1994,FY,600,Income Security,Human resources,217233,14.86,actual,omb-hist-fy2027
+1994,FY,650,Social Security,Human resources,319565,21.86,actual,omb-hist-fy2027
+1994,FY,700,Veterans Benefits and Services,Human resources,37617,2.57,actual,omb-hist-fy2027
+1994,FY,750,Administration of Justice,Other functions,15516,1.06,actual,omb-hist-fy2027
+1994,FY,800,General Government,Other functions,11159,0.76,actual,omb-hist-fy2027
+1994,FY,900,Net Interest,Net interest,202932,13.88,actual,omb-hist-fy2027
+1994,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-37772,-2.58,actual,omb-hist-fy2027
+1995,FY,050,National Defense,National defense,272063,17.95,actual,omb-hist-fy2027
+1995,FY,150,International Affairs,Other functions,16429,1.08,actual,omb-hist-fy2027
+1995,FY,250,"General Science, Space, and Technology",Other functions,16692,1.1,actual,omb-hist-fy2027
+1995,FY,270,Energy,Physical resources,4936,0.33,actual,omb-hist-fy2027
+1995,FY,300,Natural Resources and Environment,Physical resources,21889,1.44,actual,omb-hist-fy2027
+1995,FY,350,Agriculture,Other functions,9671,0.64,actual,omb-hist-fy2027
+1995,FY,370,Commerce and Housing Credit,Physical resources,-17808,-1.17,actual,omb-hist-fy2027
+1995,FY,400,Transportation,Physical resources,39350,2.6,actual,omb-hist-fy2027
+1995,FY,450,Community and Regional Development,Physical resources,10746,0.71,actual,omb-hist-fy2027
+1995,FY,500,"Education, Training, Employment, and Social Services",Human resources,51067,3.37,actual,omb-hist-fy2027
+1995,FY,550,Health,Human resources,115352,7.61,actual,omb-hist-fy2027
+1995,FY,570,Medicare,Human resources,159855,10.55,actual,omb-hist-fy2027
+1995,FY,600,Income Security,Human resources,223758,14.76,actual,omb-hist-fy2027
+1995,FY,650,Social Security,Human resources,335846,22.16,actual,omb-hist-fy2027
+1995,FY,700,Veterans Benefits and Services,Human resources,37910,2.5,actual,omb-hist-fy2027
+1995,FY,750,Administration of Justice,Other functions,16508,1.09,actual,omb-hist-fy2027
+1995,FY,800,General Government,Other functions,13799,0.91,actual,omb-hist-fy2027
+1995,FY,900,Net Interest,Net interest,232134,15.31,actual,omb-hist-fy2027
+1995,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-44455,-2.93,actual,omb-hist-fy2027
+1996,FY,050,National Defense,National defense,265748,17.03,actual,omb-hist-fy2027
+1996,FY,150,International Affairs,Other functions,13487,0.86,actual,omb-hist-fy2027
+1996,FY,250,"General Science, Space, and Technology",Other functions,16684,1.07,actual,omb-hist-fy2027
+1996,FY,270,Energy,Physical resources,2839,0.18,actual,omb-hist-fy2027
+1996,FY,300,Natural Resources and Environment,Physical resources,21503,1.38,actual,omb-hist-fy2027
+1996,FY,350,Agriculture,Other functions,9035,0.58,actual,omb-hist-fy2027
+1996,FY,370,Commerce and Housing Credit,Physical resources,-10478,-0.67,actual,omb-hist-fy2027
+1996,FY,400,Transportation,Physical resources,39565,2.54,actual,omb-hist-fy2027
+1996,FY,450,Community and Regional Development,Physical resources,10741,0.69,actual,omb-hist-fy2027
+1996,FY,500,"Education, Training, Employment, and Social Services",Human resources,48334,3.1,actual,omb-hist-fy2027
+1996,FY,550,Health,Human resources,119342,7.65,actual,omb-hist-fy2027
+1996,FY,570,Medicare,Human resources,174225,11.16,actual,omb-hist-fy2027
+1996,FY,600,Income Security,Human resources,229699,14.72,actual,omb-hist-fy2027
+1996,FY,650,Social Security,Human resources,349671,22.41,actual,omb-hist-fy2027
+1996,FY,700,Veterans Benefits and Services,Human resources,37003,2.37,actual,omb-hist-fy2027
+1996,FY,750,Administration of Justice,Other functions,17898,1.15,actual,omb-hist-fy2027
+1996,FY,800,General Government,Other functions,11755,0.75,actual,omb-hist-fy2027
+1996,FY,900,Net Interest,Net interest,241053,15.45,actual,omb-hist-fy2027
+1996,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-37620,-2.41,actual,omb-hist-fy2027
+1997,FY,050,National Defense,National defense,270502,16.89,actual,omb-hist-fy2027
+1997,FY,150,International Affairs,Other functions,15173,0.95,actual,omb-hist-fy2027
+1997,FY,250,"General Science, Space, and Technology",Other functions,17136,1.07,actual,omb-hist-fy2027
+1997,FY,270,Energy,Physical resources,1475,0.09,actual,omb-hist-fy2027
+1997,FY,300,Natural Resources and Environment,Physical resources,21201,1.32,actual,omb-hist-fy2027
+1997,FY,350,Agriculture,Other functions,8889,0.56,actual,omb-hist-fy2027
+1997,FY,370,Commerce and Housing Credit,Physical resources,-14640,-0.91,actual,omb-hist-fy2027
+1997,FY,400,Transportation,Physical resources,40767,2.55,actual,omb-hist-fy2027
+1997,FY,450,Community and Regional Development,Physical resources,11049,0.69,actual,omb-hist-fy2027
+1997,FY,500,"Education, Training, Employment, and Social Services",Human resources,49014,3.06,actual,omb-hist-fy2027
+1997,FY,550,Health,Human resources,123790,7.73,actual,omb-hist-fy2027
+1997,FY,570,Medicare,Human resources,190016,11.87,actual,omb-hist-fy2027
+1997,FY,600,Income Security,Human resources,234986,14.68,actual,omb-hist-fy2027
+1997,FY,650,Social Security,Human resources,365251,22.81,actual,omb-hist-fy2027
+1997,FY,700,Veterans Benefits and Services,Human resources,39332,2.46,actual,omb-hist-fy2027
+1997,FY,750,Administration of Justice,Other functions,20617,1.29,actual,omb-hist-fy2027
+1997,FY,800,General Government,Other functions,12547,0.78,actual,omb-hist-fy2027
+1997,FY,900,Net Interest,Net interest,243984,15.24,actual,omb-hist-fy2027
+1997,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-49973,-3.12,actual,omb-hist-fy2027
+1998,FY,050,National Defense,National defense,268194,16.23,actual,omb-hist-fy2027
+1998,FY,150,International Affairs,Other functions,13054,0.79,actual,omb-hist-fy2027
+1998,FY,250,"General Science, Space, and Technology",Other functions,18172,1.1,actual,omb-hist-fy2027
+1998,FY,270,Energy,Physical resources,1270,0.08,actual,omb-hist-fy2027
+1998,FY,300,Natural Resources and Environment,Physical resources,22278,1.35,actual,omb-hist-fy2027
+1998,FY,350,Agriculture,Other functions,12077,0.73,actual,omb-hist-fy2027
+1998,FY,370,Commerce and Housing Credit,Physical resources,1007,0.06,actual,omb-hist-fy2027
+1998,FY,400,Transportation,Physical resources,40343,2.44,actual,omb-hist-fy2027
+1998,FY,450,Community and Regional Development,Physical resources,9771,0.59,actual,omb-hist-fy2027
+1998,FY,500,"Education, Training, Employment, and Social Services",Human resources,50534,3.06,actual,omb-hist-fy2027
+1998,FY,550,Health,Human resources,131403,7.95,actual,omb-hist-fy2027
+1998,FY,570,Medicare,Human resources,192822,11.67,actual,omb-hist-fy2027
+1998,FY,600,Income Security,Human resources,237698,14.38,actual,omb-hist-fy2027
+1998,FY,650,Social Security,Human resources,379215,22.95,actual,omb-hist-fy2027
+1998,FY,700,Veterans Benefits and Services,Human resources,41793,2.53,actual,omb-hist-fy2027
+1998,FY,750,Administration of Justice,Other functions,23359,1.41,actual,omb-hist-fy2027
+1998,FY,800,General Government,Other functions,15544,0.94,actual,omb-hist-fy2027
+1998,FY,900,Net Interest,Net interest,241118,14.59,actual,omb-hist-fy2027
+1998,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-47194,-2.86,actual,omb-hist-fy2027
+1999,FY,050,National Defense,National defense,274769,16.15,actual,omb-hist-fy2027
+1999,FY,150,International Affairs,Other functions,15239,0.9,actual,omb-hist-fy2027
+1999,FY,250,"General Science, Space, and Technology",Other functions,18084,1.06,actual,omb-hist-fy2027
+1999,FY,270,Energy,Physical resources,911,0.05,actual,omb-hist-fy2027
+1999,FY,300,Natural Resources and Environment,Physical resources,23943,1.41,actual,omb-hist-fy2027
+1999,FY,350,Agriculture,Other functions,22879,1.34,actual,omb-hist-fy2027
+1999,FY,370,Commerce and Housing Credit,Physical resources,2641,0.16,actual,omb-hist-fy2027
+1999,FY,400,Transportation,Physical resources,42532,2.5,actual,omb-hist-fy2027
+1999,FY,450,Community and Regional Development,Physical resources,11865,0.7,actual,omb-hist-fy2027
+1999,FY,500,"Education, Training, Employment, and Social Services",Human resources,50608,2.97,actual,omb-hist-fy2027
+1999,FY,550,Health,Human resources,141045,8.29,actual,omb-hist-fy2027
+1999,FY,570,Medicare,Human resources,190447,11.19,actual,omb-hist-fy2027
+1999,FY,600,Income Security,Human resources,242417,14.24,actual,omb-hist-fy2027
+1999,FY,650,Social Security,Human resources,390037,22.92,actual,omb-hist-fy2027
+1999,FY,700,Veterans Benefits and Services,Human resources,43216,2.54,actual,omb-hist-fy2027
+1999,FY,750,Administration of Justice,Other functions,26536,1.56,actual,omb-hist-fy2027
+1999,FY,800,General Government,Other functions,15363,0.9,actual,omb-hist-fy2027
+1999,FY,900,Net Interest,Net interest,229755,13.5,actual,omb-hist-fy2027
+1999,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-40445,-2.38,actual,omb-hist-fy2027
+2000,FY,050,National Defense,National defense,294363,16.45,actual,omb-hist-fy2027
+2000,FY,150,International Affairs,Other functions,17213,0.96,actual,omb-hist-fy2027
+2000,FY,250,"General Science, Space, and Technology",Other functions,18594,1.04,actual,omb-hist-fy2027
+2000,FY,270,Energy,Physical resources,-761,-0.04,actual,omb-hist-fy2027
+2000,FY,300,Natural Resources and Environment,Physical resources,25003,1.4,actual,omb-hist-fy2027
+2000,FY,350,Agriculture,Other functions,36458,2.04,actual,omb-hist-fy2027
+2000,FY,370,Commerce and Housing Credit,Physical resources,3207,0.18,actual,omb-hist-fy2027
+2000,FY,400,Transportation,Physical resources,46853,2.62,actual,omb-hist-fy2027
+2000,FY,450,Community and Regional Development,Physical resources,10623,0.59,actual,omb-hist-fy2027
+2000,FY,500,"Education, Training, Employment, and Social Services",Human resources,53766,3.01,actual,omb-hist-fy2027
+2000,FY,550,Health,Human resources,154502,8.64,actual,omb-hist-fy2027
+2000,FY,570,Medicare,Human resources,197113,11.02,actual,omb-hist-fy2027
+2000,FY,600,Income Security,Human resources,253673,14.18,actual,omb-hist-fy2027
+2000,FY,650,Social Security,Human resources,409423,22.89,actual,omb-hist-fy2027
+2000,FY,700,Veterans Benefits and Services,Human resources,47040,2.63,actual,omb-hist-fy2027
+2000,FY,750,Administration of Justice,Other functions,28499,1.59,actual,omb-hist-fy2027
+2000,FY,800,General Government,Other functions,13013,0.73,actual,omb-hist-fy2027
+2000,FY,900,Net Interest,Net interest,222949,12.46,actual,omb-hist-fy2027
+2000,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-42581,-2.38,actual,omb-hist-fy2027
+2001,FY,050,National Defense,National defense,304732,16.36,actual,omb-hist-fy2027
+2001,FY,150,International Affairs,Other functions,16485,0.88,actual,omb-hist-fy2027
+2001,FY,250,"General Science, Space, and Technology",Other functions,19753,1.06,actual,omb-hist-fy2027
+2001,FY,270,Energy,Physical resources,9,0,actual,omb-hist-fy2027
+2001,FY,300,Natural Resources and Environment,Physical resources,25532,1.37,actual,omb-hist-fy2027
+2001,FY,350,Agriculture,Other functions,26252,1.41,actual,omb-hist-fy2027
+2001,FY,370,Commerce and Housing Credit,Physical resources,5731,0.31,actual,omb-hist-fy2027
+2001,FY,400,Transportation,Physical resources,54447,2.92,actual,omb-hist-fy2027
+2001,FY,450,Community and Regional Development,Physical resources,11773,0.63,actual,omb-hist-fy2027
+2001,FY,500,"Education, Training, Employment, and Social Services",Human resources,57089,3.06,actual,omb-hist-fy2027
+2001,FY,550,Health,Human resources,172238,9.25,actual,omb-hist-fy2027
+2001,FY,570,Medicare,Human resources,217384,11.67,actual,omb-hist-fy2027
+2001,FY,600,Income Security,Human resources,269724,14.48,actual,omb-hist-fy2027
+2001,FY,650,Social Security,Human resources,432958,23.24,actual,omb-hist-fy2027
+2001,FY,700,Veterans Benefits and Services,Human resources,45024,2.42,actual,omb-hist-fy2027
+2001,FY,750,Administration of Justice,Other functions,30201,1.62,actual,omb-hist-fy2027
+2001,FY,800,General Government,Other functions,14358,0.77,actual,omb-hist-fy2027
+2001,FY,900,Net Interest,Net interest,206167,11.07,actual,omb-hist-fy2027
+2001,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-47011,-2.52,actual,omb-hist-fy2027
+2002,FY,050,National Defense,National defense,348456,17.33,actual,omb-hist-fy2027
+2002,FY,150,International Affairs,Other functions,22315,1.11,actual,omb-hist-fy2027
+2002,FY,250,"General Science, Space, and Technology",Other functions,20734,1.03,actual,omb-hist-fy2027
+2002,FY,270,Energy,Physical resources,475,0.02,actual,omb-hist-fy2027
+2002,FY,300,Natural Resources and Environment,Physical resources,29426,1.46,actual,omb-hist-fy2027
+2002,FY,350,Agriculture,Other functions,21965,1.09,actual,omb-hist-fy2027
+2002,FY,370,Commerce and Housing Credit,Physical resources,-407,-0.02,actual,omb-hist-fy2027
+2002,FY,400,Transportation,Physical resources,61833,3.07,actual,omb-hist-fy2027
+2002,FY,450,Community and Regional Development,Physical resources,12981,0.65,actual,omb-hist-fy2027
+2002,FY,500,"Education, Training, Employment, and Social Services",Human resources,70592,3.51,actual,omb-hist-fy2027
+2002,FY,550,Health,Human resources,196471,9.77,actual,omb-hist-fy2027
+2002,FY,570,Medicare,Human resources,230855,11.48,actual,omb-hist-fy2027
+2002,FY,600,Income Security,Human resources,312670,15.55,actual,omb-hist-fy2027
+2002,FY,650,Social Security,Human resources,455980,22.68,actual,omb-hist-fy2027
+2002,FY,700,Veterans Benefits and Services,Human resources,50979,2.54,actual,omb-hist-fy2027
+2002,FY,750,Administration of Justice,Other functions,35061,1.74,actual,omb-hist-fy2027
+2002,FY,800,General Government,Other functions,16951,0.84,actual,omb-hist-fy2027
+2002,FY,900,Net Interest,Net interest,170949,8.5,actual,omb-hist-fy2027
+2002,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-47392,-2.36,actual,omb-hist-fy2027
+2003,FY,050,National Defense,National defense,404733,18.74,actual,omb-hist-fy2027
+2003,FY,150,International Affairs,Other functions,21199,0.98,actual,omb-hist-fy2027
+2003,FY,250,"General Science, Space, and Technology",Other functions,20831,0.96,actual,omb-hist-fy2027
+2003,FY,270,Energy,Physical resources,-725,-0.03,actual,omb-hist-fy2027
+2003,FY,300,Natural Resources and Environment,Physical resources,29667,1.37,actual,omb-hist-fy2027
+2003,FY,350,Agriculture,Other functions,22496,1.04,actual,omb-hist-fy2027
+2003,FY,370,Commerce and Housing Credit,Physical resources,727,0.03,actual,omb-hist-fy2027
+2003,FY,400,Transportation,Physical resources,67069,3.11,actual,omb-hist-fy2027
+2003,FY,450,Community and Regional Development,Physical resources,18850,0.87,actual,omb-hist-fy2027
+2003,FY,500,"Education, Training, Employment, and Social Services",Human resources,82733,3.83,actual,omb-hist-fy2027
+2003,FY,550,Health,Human resources,219605,10.17,actual,omb-hist-fy2027
+2003,FY,570,Medicare,Human resources,249433,11.55,actual,omb-hist-fy2027
+2003,FY,600,Income Security,Human resources,334574,15.49,actual,omb-hist-fy2027
+2003,FY,650,Social Security,Human resources,474680,21.98,actual,omb-hist-fy2027
+2003,FY,700,Veterans Benefits and Services,Human resources,56832,2.63,actual,omb-hist-fy2027
+2003,FY,750,Administration of Justice,Other functions,35340,1.64,actual,omb-hist-fy2027
+2003,FY,800,General Government,Other functions,23164,1.07,actual,omb-hist-fy2027
+2003,FY,900,Net Interest,Net interest,153073,7.09,actual,omb-hist-fy2027
+2003,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-54382,-2.52,actual,omb-hist-fy2027
+2004,FY,050,National Defense,National defense,455813,19.88,actual,omb-hist-fy2027
+2004,FY,150,International Affairs,Other functions,26870,1.17,actual,omb-hist-fy2027
+2004,FY,250,"General Science, Space, and Technology",Other functions,23029,1,actual,omb-hist-fy2027
+2004,FY,270,Energy,Physical resources,-147,-0.01,actual,omb-hist-fy2027
+2004,FY,300,Natural Resources and Environment,Physical resources,30694,1.34,actual,omb-hist-fy2027
+2004,FY,350,Agriculture,Other functions,15439,0.67,actual,omb-hist-fy2027
+2004,FY,370,Commerce and Housing Credit,Physical resources,5265,0.23,actual,omb-hist-fy2027
+2004,FY,400,Transportation,Physical resources,64627,2.82,actual,omb-hist-fy2027
+2004,FY,450,Community and Regional Development,Physical resources,15820,0.69,actual,omb-hist-fy2027
+2004,FY,500,"Education, Training, Employment, and Social Services",Human resources,87997,3.84,actual,omb-hist-fy2027
+2004,FY,550,Health,Human resources,240148,10.47,actual,omb-hist-fy2027
+2004,FY,570,Medicare,Human resources,269360,11.75,actual,omb-hist-fy2027
+2004,FY,600,Income Security,Human resources,333027,14.52,actual,omb-hist-fy2027
+2004,FY,650,Social Security,Human resources,495548,21.61,actual,omb-hist-fy2027
+2004,FY,700,Veterans Benefits and Services,Human resources,59729,2.61,actual,omb-hist-fy2027
+2004,FY,750,Administration of Justice,Other functions,45576,1.99,actual,omb-hist-fy2027
+2004,FY,800,General Government,Other functions,22338,0.97,actual,omb-hist-fy2027
+2004,FY,900,Net Interest,Net interest,160245,6.99,actual,omb-hist-fy2027
+2004,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-58537,-2.55,actual,omb-hist-fy2027
+2005,FY,050,National Defense,National defense,495294,20.04,actual,omb-hist-fy2027
+2005,FY,150,International Affairs,Other functions,34565,1.4,actual,omb-hist-fy2027
+2005,FY,250,"General Science, Space, and Technology",Other functions,23597,0.95,actual,omb-hist-fy2027
+2005,FY,270,Energy,Physical resources,440,0.02,actual,omb-hist-fy2027
+2005,FY,300,Natural Resources and Environment,Physical resources,27983,1.13,actual,omb-hist-fy2027
+2005,FY,350,Agriculture,Other functions,26565,1.07,actual,omb-hist-fy2027
+2005,FY,370,Commerce and Housing Credit,Physical resources,7566,0.31,actual,omb-hist-fy2027
+2005,FY,400,Transportation,Physical resources,67894,2.75,actual,omb-hist-fy2027
+2005,FY,450,Community and Regional Development,Physical resources,26262,1.06,actual,omb-hist-fy2027
+2005,FY,500,"Education, Training, Employment, and Social Services",Human resources,97553,3.95,actual,omb-hist-fy2027
+2005,FY,550,Health,Human resources,250605,10.14,actual,omb-hist-fy2027
+2005,FY,570,Medicare,Human resources,298638,12.08,actual,omb-hist-fy2027
+2005,FY,600,Income Security,Human resources,345800,13.99,actual,omb-hist-fy2027
+2005,FY,650,Social Security,Human resources,523305,21.17,actual,omb-hist-fy2027
+2005,FY,700,Veterans Benefits and Services,Human resources,70112,2.84,actual,omb-hist-fy2027
+2005,FY,750,Administration of Justice,Other functions,40019,1.62,actual,omb-hist-fy2027
+2005,FY,800,General Government,Other functions,16997,0.69,actual,omb-hist-fy2027
+2005,FY,900,Net Interest,Net interest,183986,7.44,actual,omb-hist-fy2027
+2005,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-65224,-2.64,actual,omb-hist-fy2027
+2006,FY,050,National Defense,National defense,521820,19.65,actual,omb-hist-fy2027
+2006,FY,150,International Affairs,Other functions,29499,1.11,actual,omb-hist-fy2027
+2006,FY,250,"General Science, Space, and Technology",Other functions,23584,0.89,actual,omb-hist-fy2027
+2006,FY,270,Energy,Physical resources,785,0.03,actual,omb-hist-fy2027
+2006,FY,300,Natural Resources and Environment,Physical resources,33025,1.24,actual,omb-hist-fy2027
+2006,FY,350,Agriculture,Other functions,25969,0.98,actual,omb-hist-fy2027
+2006,FY,370,Commerce and Housing Credit,Physical resources,6187,0.23,actual,omb-hist-fy2027
+2006,FY,400,Transportation,Physical resources,70244,2.65,actual,omb-hist-fy2027
+2006,FY,450,Community and Regional Development,Physical resources,54465,2.05,actual,omb-hist-fy2027
+2006,FY,500,"Education, Training, Employment, and Social Services",Human resources,118473,4.46,actual,omb-hist-fy2027
+2006,FY,550,Health,Human resources,252779,9.52,actual,omb-hist-fy2027
+2006,FY,570,Medicare,Human resources,329868,12.42,actual,omb-hist-fy2027
+2006,FY,600,Income Security,Human resources,352425,13.27,actual,omb-hist-fy2027
+2006,FY,650,Social Security,Human resources,548549,20.66,actual,omb-hist-fy2027
+2006,FY,700,Veterans Benefits and Services,Human resources,69832,2.63,actual,omb-hist-fy2027
+2006,FY,750,Administration of Justice,Other functions,41016,1.54,actual,omb-hist-fy2027
+2006,FY,800,General Government,Other functions,18177,0.68,actual,omb-hist-fy2027
+2006,FY,900,Net Interest,Net interest,226603,8.53,actual,omb-hist-fy2027
+2006,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-68250,-2.57,actual,omb-hist-fy2027
+2007,FY,050,National Defense,National defense,551258,20.2,actual,omb-hist-fy2027
+2007,FY,150,International Affairs,Other functions,28482,1.04,actual,omb-hist-fy2027
+2007,FY,250,"General Science, Space, and Technology",Other functions,24407,0.89,actual,omb-hist-fy2027
+2007,FY,270,Energy,Physical resources,-852,-0.03,actual,omb-hist-fy2027
+2007,FY,300,Natural Resources and Environment,Physical resources,31721,1.16,actual,omb-hist-fy2027
+2007,FY,350,Agriculture,Other functions,17662,0.65,actual,omb-hist-fy2027
+2007,FY,370,Commerce and Housing Credit,Physical resources,487,0.02,actual,omb-hist-fy2027
+2007,FY,400,Transportation,Physical resources,72905,2.67,actual,omb-hist-fy2027
+2007,FY,450,Community and Regional Development,Physical resources,29567,1.08,actual,omb-hist-fy2027
+2007,FY,500,"Education, Training, Employment, and Social Services",Human resources,91647,3.36,actual,omb-hist-fy2027
+2007,FY,550,Health,Human resources,266425,9.76,actual,omb-hist-fy2027
+2007,FY,570,Medicare,Human resources,375407,13.76,actual,omb-hist-fy2027
+2007,FY,600,Income Security,Human resources,365931,13.41,actual,omb-hist-fy2027
+2007,FY,650,Social Security,Human resources,586153,21.48,actual,omb-hist-fy2027
+2007,FY,700,Veterans Benefits and Services,Human resources,72828,2.67,actual,omb-hist-fy2027
+2007,FY,750,Administration of Justice,Other functions,42362,1.55,actual,omb-hist-fy2027
+2007,FY,800,General Government,Other functions,17425,0.64,actual,omb-hist-fy2027
+2007,FY,900,Net Interest,Net interest,237109,8.69,actual,omb-hist-fy2027
+2007,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-82238,-3.01,actual,omb-hist-fy2027
+2008,FY,050,National Defense,National defense,616066,20.66,actual,omb-hist-fy2027
+2008,FY,150,International Affairs,Other functions,28857,0.97,actual,omb-hist-fy2027
+2008,FY,250,"General Science, Space, and Technology",Other functions,26773,0.9,actual,omb-hist-fy2027
+2008,FY,270,Energy,Physical resources,631,0.02,actual,omb-hist-fy2027
+2008,FY,300,Natural Resources and Environment,Physical resources,31820,1.07,actual,omb-hist-fy2027
+2008,FY,350,Agriculture,Other functions,18387,0.62,actual,omb-hist-fy2027
+2008,FY,370,Commerce and Housing Credit,Physical resources,27870,0.93,actual,omb-hist-fy2027
+2008,FY,400,Transportation,Physical resources,77616,2.6,actual,omb-hist-fy2027
+2008,FY,450,Community and Regional Development,Physical resources,23952,0.8,actual,omb-hist-fy2027
+2008,FY,500,"Education, Training, Employment, and Social Services",Human resources,91304,3.06,actual,omb-hist-fy2027
+2008,FY,550,Health,Human resources,280626,9.41,actual,omb-hist-fy2027
+2008,FY,570,Medicare,Human resources,390758,13.1,actual,omb-hist-fy2027
+2008,FY,600,Income Security,Human resources,431211,14.46,actual,omb-hist-fy2027
+2008,FY,650,Social Security,Human resources,617027,20.69,actual,omb-hist-fy2027
+2008,FY,700,Veterans Benefits and Services,Human resources,84711,2.84,actual,omb-hist-fy2027
+2008,FY,750,Administration of Justice,Other functions,48097,1.61,actual,omb-hist-fy2027
+2008,FY,800,General Government,Other functions,20323,0.68,actual,omb-hist-fy2027
+2008,FY,900,Net Interest,Net interest,252757,8.47,actual,omb-hist-fy2027
+2008,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-86242,-2.89,actual,omb-hist-fy2027
+2009,FY,050,National Defense,National defense,661012,18.79,actual,omb-hist-fy2027
+2009,FY,150,International Affairs,Other functions,37529,1.07,actual,omb-hist-fy2027
+2009,FY,250,"General Science, Space, and Technology",Other functions,28417,0.81,actual,omb-hist-fy2027
+2009,FY,270,Energy,Physical resources,4755,0.14,actual,omb-hist-fy2027
+2009,FY,300,Natural Resources and Environment,Physical resources,35573,1.01,actual,omb-hist-fy2027
+2009,FY,350,Agriculture,Other functions,22237,0.63,actual,omb-hist-fy2027
+2009,FY,370,Commerce and Housing Credit,Physical resources,291535,8.29,actual,omb-hist-fy2027
+2009,FY,400,Transportation,Physical resources,84289,2.4,actual,omb-hist-fy2027
+2009,FY,450,Community and Regional Development,Physical resources,27676,0.79,actual,omb-hist-fy2027
+2009,FY,500,"Education, Training, Employment, and Social Services",Human resources,79744,2.27,actual,omb-hist-fy2027
+2009,FY,550,Health,Human resources,334368,9.51,actual,omb-hist-fy2027
+2009,FY,570,Medicare,Human resources,430093,12.23,actual,omb-hist-fy2027
+2009,FY,600,Income Security,Human resources,533080,15.15,actual,omb-hist-fy2027
+2009,FY,650,Social Security,Human resources,682963,19.42,actual,omb-hist-fy2027
+2009,FY,700,Veterans Benefits and Services,Human resources,95545,2.72,actual,omb-hist-fy2027
+2009,FY,750,Administration of Justice,Other functions,52581,1.49,actual,omb-hist-fy2027
+2009,FY,800,General Government,Other functions,22017,0.63,actual,omb-hist-fy2027
+2009,FY,900,Net Interest,Net interest,186902,5.31,actual,omb-hist-fy2027
+2009,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-92639,-2.63,actual,omb-hist-fy2027
+2010,FY,050,National Defense,National defense,693485,20.06,actual,omb-hist-fy2027
+2010,FY,150,International Affairs,Other functions,45195,1.31,actual,omb-hist-fy2027
+2010,FY,250,"General Science, Space, and Technology",Other functions,30100,0.87,actual,omb-hist-fy2027
+2010,FY,270,Energy,Physical resources,11618,0.34,actual,omb-hist-fy2027
+2010,FY,300,Natural Resources and Environment,Physical resources,43667,1.26,actual,omb-hist-fy2027
+2010,FY,350,Agriculture,Other functions,21356,0.62,actual,omb-hist-fy2027
+2010,FY,370,Commerce and Housing Credit,Physical resources,-82316,-2.38,actual,omb-hist-fy2027
+2010,FY,400,Transportation,Physical resources,91972,2.66,actual,omb-hist-fy2027
+2010,FY,450,Community and Regional Development,Physical resources,23894,0.69,actual,omb-hist-fy2027
+2010,FY,500,"Education, Training, Employment, and Social Services",Human resources,128595,3.72,actual,omb-hist-fy2027
+2010,FY,550,Health,Human resources,369081,10.68,actual,omb-hist-fy2027
+2010,FY,570,Medicare,Human resources,451636,13.06,actual,omb-hist-fy2027
+2010,FY,600,Income Security,Human resources,622106,18,actual,omb-hist-fy2027
+2010,FY,650,Social Security,Human resources,706737,20.44,actual,omb-hist-fy2027
+2010,FY,700,Veterans Benefits and Services,Human resources,108478,3.14,actual,omb-hist-fy2027
+2010,FY,750,Administration of Justice,Other functions,54383,1.57,actual,omb-hist-fy2027
+2010,FY,800,General Government,Other functions,23014,0.67,actual,omb-hist-fy2027
+2010,FY,900,Net Interest,Net interest,196194,5.68,actual,omb-hist-fy2027
+2010,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-82116,-2.38,actual,omb-hist-fy2027
+2011,FY,050,National Defense,National defense,705554,19.58,actual,omb-hist-fy2027
+2011,FY,150,International Affairs,Other functions,45685,1.27,actual,omb-hist-fy2027
+2011,FY,250,"General Science, Space, and Technology",Other functions,29466,0.82,actual,omb-hist-fy2027
+2011,FY,270,Energy,Physical resources,12174,0.34,actual,omb-hist-fy2027
+2011,FY,300,Natural Resources and Environment,Physical resources,45473,1.26,actual,omb-hist-fy2027
+2011,FY,350,Agriculture,Other functions,20662,0.57,actual,omb-hist-fy2027
+2011,FY,370,Commerce and Housing Credit,Physical resources,-12564,-0.35,actual,omb-hist-fy2027
+2011,FY,400,Transportation,Physical resources,92966,2.58,actual,omb-hist-fy2027
+2011,FY,450,Community and Regional Development,Physical resources,23883,0.66,actual,omb-hist-fy2027
+2011,FY,500,"Education, Training, Employment, and Social Services",Human resources,101256,2.81,actual,omb-hist-fy2027
+2011,FY,550,Health,Human resources,372481,10.34,actual,omb-hist-fy2027
+2011,FY,570,Medicare,Human resources,485653,13.48,actual,omb-hist-fy2027
+2011,FY,600,Income Security,Human resources,597269,16.58,actual,omb-hist-fy2027
+2011,FY,650,Social Security,Human resources,730811,20.28,actual,omb-hist-fy2027
+2011,FY,700,Veterans Benefits and Services,Human resources,127269,3.53,actual,omb-hist-fy2027
+2011,FY,750,Administration of Justice,Other functions,56056,1.56,actual,omb-hist-fy2027
+2011,FY,800,General Government,Other functions,27476,0.76,actual,omb-hist-fy2027
+2011,FY,900,Net Interest,Net interest,229962,6.38,actual,omb-hist-fy2027
+2011,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-88467,-2.46,actual,omb-hist-fy2027
+2012,FY,050,National Defense,National defense,677852,19.22,actual,omb-hist-fy2027
+2012,FY,150,International Affairs,Other functions,36802,1.04,actual,omb-hist-fy2027
+2012,FY,250,"General Science, Space, and Technology",Other functions,29060,0.82,actual,omb-hist-fy2027
+2012,FY,270,Energy,Physical resources,14858,0.42,actual,omb-hist-fy2027
+2012,FY,300,Natural Resources and Environment,Physical resources,41631,1.18,actual,omb-hist-fy2027
+2012,FY,350,Agriculture,Other functions,17791,0.5,actual,omb-hist-fy2027
+2012,FY,370,Commerce and Housing Credit,Physical resources,40647,1.15,actual,omb-hist-fy2027
+2012,FY,400,Transportation,Physical resources,93019,2.64,actual,omb-hist-fy2027
+2012,FY,450,Community and Regional Development,Physical resources,25132,0.71,actual,omb-hist-fy2027
+2012,FY,500,"Education, Training, Employment, and Social Services",Human resources,90822,2.58,actual,omb-hist-fy2027
+2012,FY,550,Health,Human resources,346755,9.83,actual,omb-hist-fy2027
+2012,FY,570,Medicare,Human resources,471793,13.38,actual,omb-hist-fy2027
+2012,FY,600,Income Security,Human resources,541248,15.35,actual,omb-hist-fy2027
+2012,FY,650,Social Security,Human resources,773290,21.93,actual,omb-hist-fy2027
+2012,FY,700,Veterans Benefits and Services,Human resources,124679,3.54,actual,omb-hist-fy2027
+2012,FY,750,Administration of Justice,Other functions,56277,1.6,actual,omb-hist-fy2027
+2012,FY,800,General Government,Other functions,28035,0.79,actual,omb-hist-fy2027
+2012,FY,900,Net Interest,Net interest,220408,6.25,actual,omb-hist-fy2027
+2012,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-103536,-2.94,actual,omb-hist-fy2027
+2013,FY,050,National Defense,National defense,633446,18.33,actual,omb-hist-fy2027
+2013,FY,150,International Affairs,Other functions,46464,1.34,actual,omb-hist-fy2027
+2013,FY,250,"General Science, Space, and Technology",Other functions,28908,0.84,actual,omb-hist-fy2027
+2013,FY,270,Energy,Physical resources,11042,0.32,actual,omb-hist-fy2027
+2013,FY,300,Natural Resources and Environment,Physical resources,38145,1.1,actual,omb-hist-fy2027
+2013,FY,350,Agriculture,Other functions,29678,0.86,actual,omb-hist-fy2027
+2013,FY,370,Commerce and Housing Credit,Physical resources,-83198,-2.41,actual,omb-hist-fy2027
+2013,FY,400,Transportation,Physical resources,91673,2.65,actual,omb-hist-fy2027
+2013,FY,450,Community and Regional Development,Physical resources,32335,0.94,actual,omb-hist-fy2027
+2013,FY,500,"Education, Training, Employment, and Social Services",Human resources,72860,2.11,actual,omb-hist-fy2027
+2013,FY,550,Health,Human resources,358264,10.37,actual,omb-hist-fy2027
+2013,FY,570,Medicare,Human resources,497826,14.41,actual,omb-hist-fy2027
+2013,FY,600,Income Security,Human resources,536411,15.53,actual,omb-hist-fy2027
+2013,FY,650,Social Security,Human resources,813551,23.55,actual,omb-hist-fy2027
+2013,FY,700,Veterans Benefits and Services,Human resources,139038,4.02,actual,omb-hist-fy2027
+2013,FY,750,Administration of Justice,Other functions,52601,1.52,actual,omb-hist-fy2027
+2013,FY,800,General Government,Other functions,27737,0.8,actual,omb-hist-fy2027
+2013,FY,900,Net Interest,Net interest,220885,6.39,actual,omb-hist-fy2027
+2013,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-92785,-2.69,actual,omb-hist-fy2027
+2014,FY,050,National Defense,National defense,603457,17.21,actual,omb-hist-fy2027
+2014,FY,150,International Affairs,Other functions,46879,1.34,actual,omb-hist-fy2027
+2014,FY,250,"General Science, Space, and Technology",Other functions,28570,0.81,actual,omb-hist-fy2027
+2014,FY,270,Energy,Physical resources,5270,0.15,actual,omb-hist-fy2027
+2014,FY,300,Natural Resources and Environment,Physical resources,36171,1.03,actual,omb-hist-fy2027
+2014,FY,350,Agriculture,Other functions,24386,0.7,actual,omb-hist-fy2027
+2014,FY,370,Commerce and Housing Credit,Physical resources,-94861,-2.71,actual,omb-hist-fy2027
+2014,FY,400,Transportation,Physical resources,91915,2.62,actual,omb-hist-fy2027
+2014,FY,450,Community and Regional Development,Physical resources,20670,0.59,actual,omb-hist-fy2027
+2014,FY,500,"Education, Training, Employment, and Social Services",Human resources,90610,2.58,actual,omb-hist-fy2027
+2014,FY,550,Health,Human resources,409497,11.68,actual,omb-hist-fy2027
+2014,FY,570,Medicare,Human resources,511688,14.59,actual,omb-hist-fy2027
+2014,FY,600,Income Security,Human resources,513596,14.65,actual,omb-hist-fy2027
+2014,FY,650,Social Security,Human resources,850533,24.26,actual,omb-hist-fy2027
+2014,FY,700,Veterans Benefits and Services,Human resources,149621,4.27,actual,omb-hist-fy2027
+2014,FY,750,Administration of Justice,Other functions,50457,1.44,actual,omb-hist-fy2027
+2014,FY,800,General Government,Other functions,26913,0.77,actual,omb-hist-fy2027
+2014,FY,900,Net Interest,Net interest,228956,6.53,actual,omb-hist-fy2027
+2014,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-88044,-2.51,actual,omb-hist-fy2027
+2015,FY,050,National Defense,National defense,589659,15.97,actual,omb-hist-fy2027
+2015,FY,150,International Affairs,Other functions,52040,1.41,actual,omb-hist-fy2027
+2015,FY,250,"General Science, Space, and Technology",Other functions,29412,0.8,actual,omb-hist-fy2027
+2015,FY,270,Energy,Physical resources,6841,0.19,actual,omb-hist-fy2027
+2015,FY,300,Natural Resources and Environment,Physical resources,36033,0.98,actual,omb-hist-fy2027
+2015,FY,350,Agriculture,Other functions,18500,0.5,actual,omb-hist-fy2027
+2015,FY,370,Commerce and Housing Credit,Physical resources,-37905,-1.03,actual,omb-hist-fy2027
+2015,FY,400,Transportation,Physical resources,89533,2.43,actual,omb-hist-fy2027
+2015,FY,450,Community and Regional Development,Physical resources,20669,0.56,actual,omb-hist-fy2027
+2015,FY,500,"Education, Training, Employment, and Social Services",Human resources,122035,3.31,actual,omb-hist-fy2027
+2015,FY,550,Health,Human resources,482257,13.06,actual,omb-hist-fy2027
+2015,FY,570,Medicare,Human resources,546202,14.79,actual,omb-hist-fy2027
+2015,FY,600,Income Security,Human resources,508800,13.78,actual,omb-hist-fy2027
+2015,FY,650,Social Security,Human resources,887753,24.05,actual,omb-hist-fy2027
+2015,FY,700,Veterans Benefits and Services,Human resources,159781,4.33,actual,omb-hist-fy2027
+2015,FY,750,Administration of Justice,Other functions,51906,1.41,actual,omb-hist-fy2027
+2015,FY,800,General Government,Other functions,20956,0.57,actual,omb-hist-fy2027
+2015,FY,900,Net Interest,Net interest,223181,6.05,actual,omb-hist-fy2027
+2015,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-115803,-3.14,actual,omb-hist-fy2027
+2016,FY,050,National Defense,National defense,593372,15.4,actual,omb-hist-fy2027
+2016,FY,150,International Affairs,Other functions,45306,1.18,actual,omb-hist-fy2027
+2016,FY,250,"General Science, Space, and Technology",Other functions,30174,0.78,actual,omb-hist-fy2027
+2016,FY,270,Energy,Physical resources,3721,0.1,actual,omb-hist-fy2027
+2016,FY,300,Natural Resources and Environment,Physical resources,39081,1.01,actual,omb-hist-fy2027
+2016,FY,350,Agriculture,Other functions,18344,0.48,actual,omb-hist-fy2027
+2016,FY,370,Commerce and Housing Credit,Physical resources,-34077,-0.88,actual,omb-hist-fy2027
+2016,FY,400,Transportation,Physical resources,92566,2.4,actual,omb-hist-fy2027
+2016,FY,450,Community and Regional Development,Physical resources,20140,0.52,actual,omb-hist-fy2027
+2016,FY,500,"Education, Training, Employment, and Social Services",Human resources,109709,2.85,actual,omb-hist-fy2027
+2016,FY,550,Health,Human resources,511325,13.27,actual,omb-hist-fy2027
+2016,FY,570,Medicare,Human resources,594536,15.43,actual,omb-hist-fy2027
+2016,FY,600,Income Security,Human resources,514098,13.34,actual,omb-hist-fy2027
+2016,FY,650,Social Security,Human resources,916067,23.78,actual,omb-hist-fy2027
+2016,FY,700,Veterans Benefits and Services,Human resources,174557,4.53,actual,omb-hist-fy2027
+2016,FY,750,Administration of Justice,Other functions,55768,1.45,actual,omb-hist-fy2027
+2016,FY,800,General Government,Other functions,23146,0.6,actual,omb-hist-fy2027
+2016,FY,900,Net Interest,Net interest,240033,6.23,actual,omb-hist-fy2027
+2016,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-95251,-2.47,actual,omb-hist-fy2027
+2017,FY,050,National Defense,National defense,598723,15.04,actual,omb-hist-fy2027
+2017,FY,150,International Affairs,Other functions,46308,1.16,actual,omb-hist-fy2027
+2017,FY,250,"General Science, Space, and Technology",Other functions,30398,0.76,actual,omb-hist-fy2027
+2017,FY,270,Energy,Physical resources,3856,0.1,actual,omb-hist-fy2027
+2017,FY,300,Natural Resources and Environment,Physical resources,37896,0.95,actual,omb-hist-fy2027
+2017,FY,350,Agriculture,Other functions,18872,0.47,actual,omb-hist-fy2027
+2017,FY,370,Commerce and Housing Credit,Physical resources,-26685,-0.67,actual,omb-hist-fy2027
+2017,FY,400,Transportation,Physical resources,93552,2.35,actual,omb-hist-fy2027
+2017,FY,450,Community and Regional Development,Physical resources,24907,0.63,actual,omb-hist-fy2027
+2017,FY,500,"Education, Training, Employment, and Social Services",Human resources,143953,3.62,actual,omb-hist-fy2027
+2017,FY,550,Health,Human resources,533152,13.39,actual,omb-hist-fy2027
+2017,FY,570,Medicare,Human resources,597307,15,actual,omb-hist-fy2027
+2017,FY,600,Income Security,Human resources,503443,12.64,actual,omb-hist-fy2027
+2017,FY,650,Social Security,Human resources,944878,23.73,actual,omb-hist-fy2027
+2017,FY,700,Veterans Benefits and Services,Human resources,176584,4.43,actual,omb-hist-fy2027
+2017,FY,750,Administration of Justice,Other functions,57944,1.46,actual,omb-hist-fy2027
+2017,FY,800,General Government,Other functions,23821,0.6,actual,omb-hist-fy2027
+2017,FY,900,Net Interest,Net interest,262551,6.59,actual,omb-hist-fy2027
+2017,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-89826,-2.26,actual,omb-hist-fy2027
+2018,FY,050,National Defense,National defense,631251,15.36,actual,omb-hist-fy2027
+2018,FY,150,International Affairs,Other functions,48875,1.19,actual,omb-hist-fy2027
+2018,FY,250,"General Science, Space, and Technology",Other functions,31536,0.77,actual,omb-hist-fy2027
+2018,FY,270,Energy,Physical resources,2169,0.05,actual,omb-hist-fy2027
+2018,FY,300,Natural Resources and Environment,Physical resources,39075,0.95,actual,omb-hist-fy2027
+2018,FY,350,Agriculture,Other functions,21789,0.53,actual,omb-hist-fy2027
+2018,FY,370,Commerce and Housing Credit,Physical resources,-9470,-0.23,actual,omb-hist-fy2027
+2018,FY,400,Transportation,Physical resources,92785,2.26,actual,omb-hist-fy2027
+2018,FY,450,Community and Regional Development,Physical resources,42159,1.03,actual,omb-hist-fy2027
+2018,FY,500,"Education, Training, Employment, and Social Services",Human resources,95503,2.32,actual,omb-hist-fy2027
+2018,FY,550,Health,Human resources,551219,13.41,actual,omb-hist-fy2027
+2018,FY,570,Medicare,Human resources,588706,14.33,actual,omb-hist-fy2027
+2018,FY,600,Income Security,Human resources,495289,12.05,actual,omb-hist-fy2027
+2018,FY,650,Social Security,Human resources,987791,24.04,actual,omb-hist-fy2027
+2018,FY,700,Veterans Benefits and Services,Human resources,178895,4.35,actual,omb-hist-fy2027
+2018,FY,750,Administration of Justice,Other functions,60418,1.47,actual,omb-hist-fy2027
+2018,FY,800,General Government,Other functions,23885,0.58,actual,omb-hist-fy2027
+2018,FY,900,Net Interest,Net interest,324975,7.91,actual,omb-hist-fy2027
+2018,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-97869,-2.38,actual,omb-hist-fy2027
+2019,FY,050,National Defense,National defense,685707,15.42,actual,omb-hist-fy2027
+2019,FY,150,International Affairs,Other functions,53035,1.19,actual,omb-hist-fy2027
+2019,FY,250,"General Science, Space, and Technology",Other functions,32414,0.73,actual,omb-hist-fy2027
+2019,FY,270,Energy,Physical resources,5041,0.11,actual,omb-hist-fy2027
+2019,FY,300,Natural Resources and Environment,Physical resources,37836,0.85,actual,omb-hist-fy2027
+2019,FY,350,Agriculture,Other functions,38257,0.86,actual,omb-hist-fy2027
+2019,FY,370,Commerce and Housing Credit,Physical resources,-25715,-0.58,actual,omb-hist-fy2027
+2019,FY,400,Transportation,Physical resources,95756,2.15,actual,omb-hist-fy2027
+2019,FY,450,Community and Regional Development,Physical resources,26784,0.6,actual,omb-hist-fy2027
+2019,FY,500,"Education, Training, Employment, and Social Services",Human resources,136700,3.07,actual,omb-hist-fy2027
+2019,FY,550,Health,Human resources,584816,13.15,actual,omb-hist-fy2027
+2019,FY,570,Medicare,Human resources,650996,14.64,actual,omb-hist-fy2027
+2019,FY,600,Income Security,Human resources,514787,11.58,actual,omb-hist-fy2027
+2019,FY,650,Social Security,Human resources,1044409,23.49,actual,omb-hist-fy2027
+2019,FY,700,Veterans Benefits and Services,Human resources,199843,4.49,actual,omb-hist-fy2027
+2019,FY,750,Administration of Justice,Other functions,65832,1.48,actual,omb-hist-fy2027
+2019,FY,800,General Government,Other functions,23488,0.53,actual,omb-hist-fy2027
+2019,FY,900,Net Interest,Net interest,375158,8.44,actual,omb-hist-fy2027
+2019,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-98192,-2.21,actual,omb-hist-fy2027
+2020,FY,050,National Defense,National defense,724589,11.12,actual,omb-hist-fy2027
+2020,FY,150,International Affairs,Other functions,30923,0.47,actual,omb-hist-fy2027
+2020,FY,250,"General Science, Space, and Technology",Other functions,34022,0.52,actual,omb-hist-fy2027
+2020,FY,270,Energy,Physical resources,7083,0.11,actual,omb-hist-fy2027
+2020,FY,300,Natural Resources and Environment,Physical resources,42445,0.65,actual,omb-hist-fy2027
+2020,FY,350,Agriculture,Other functions,47298,0.73,actual,omb-hist-fy2027
+2020,FY,370,Commerce and Housing Credit,Physical resources,572071,8.78,actual,omb-hist-fy2027
+2020,FY,400,Transportation,Physical resources,145623,2.23,actual,omb-hist-fy2027
+2020,FY,450,Community and Regional Development,Physical resources,81878,1.26,actual,omb-hist-fy2027
+2020,FY,500,"Education, Training, Employment, and Social Services",Human resources,237754,3.65,actual,omb-hist-fy2027
+2020,FY,550,Health,Human resources,747582,11.47,actual,omb-hist-fy2027
+2020,FY,570,Medicare,Human resources,776225,11.91,actual,omb-hist-fy2027
+2020,FY,600,Income Security,Human resources,1263639,19.39,actual,omb-hist-fy2027
+2020,FY,650,Social Security,Human resources,1095816,16.82,actual,omb-hist-fy2027
+2020,FY,700,Veterans Benefits and Services,Human resources,218655,3.36,actual,omb-hist-fy2027
+2020,FY,750,Administration of Justice,Other functions,71997,1.1,actual,omb-hist-fy2027
+2020,FY,800,General Government,Other functions,180109,2.76,actual,omb-hist-fy2027
+2020,FY,900,Net Interest,Net interest,345470,5.3,actual,omb-hist-fy2027
+2020,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-106362,-1.63,actual,omb-hist-fy2027
+2021,FY,050,National Defense,National defense,753897,11.05,actual,omb-hist-fy2027
+2021,FY,150,International Affairs,Other functions,45195,0.66,actual,omb-hist-fy2027
+2021,FY,250,"General Science, Space, and Technology",Other functions,35534,0.52,actual,omb-hist-fy2027
+2021,FY,270,Energy,Physical resources,5977,0.09,actual,omb-hist-fy2027
+2021,FY,300,Natural Resources and Environment,Physical resources,44151,0.65,actual,omb-hist-fy2027
+2021,FY,350,Agriculture,Other functions,47398,0.69,actual,omb-hist-fy2027
+2021,FY,370,Commerce and Housing Credit,Physical resources,307847,4.51,actual,omb-hist-fy2027
+2021,FY,400,Transportation,Physical resources,154291,2.26,actual,omb-hist-fy2027
+2021,FY,450,Community and Regional Development,Physical resources,44655,0.65,actual,omb-hist-fy2027
+2021,FY,500,"Education, Training, Employment, and Social Services",Human resources,298406,4.38,actual,omb-hist-fy2027
+2021,FY,550,Health,Human resources,796450,11.68,actual,omb-hist-fy2027
+2021,FY,570,Medicare,Human resources,696458,10.21,actual,omb-hist-fy2027
+2021,FY,600,Income Security,Human resources,1647729,24.16,actual,omb-hist-fy2027
+2021,FY,650,Social Security,Human resources,1134586,16.63,actual,omb-hist-fy2027
+2021,FY,700,Veterans Benefits and Services,Human resources,234282,3.43,actual,omb-hist-fy2027
+2021,FY,750,Administration of Justice,Other functions,71430,1.05,actual,omb-hist-fy2027
+2021,FY,800,General Government,Other functions,273941,4.02,actual,omb-hist-fy2027
+2021,FY,900,Net Interest,Net interest,352338,5.17,actual,omb-hist-fy2027
+2021,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-123860,-1.82,actual,omb-hist-fy2027
+2022,FY,050,National Defense,National defense,765649,12.21,actual,omb-hist-fy2027
+2022,FY,150,International Affairs,Other functions,70555,1.13,actual,omb-hist-fy2027
+2022,FY,250,"General Science, Space, and Technology",Other functions,37404,0.6,actual,omb-hist-fy2027
+2022,FY,270,Energy,Physical resources,-9132,-0.15,actual,omb-hist-fy2027
+2022,FY,300,Natural Resources and Environment,Physical resources,40951,0.65,actual,omb-hist-fy2027
+2022,FY,350,Agriculture,Other functions,33065,0.53,actual,omb-hist-fy2027
+2022,FY,370,Commerce and Housing Credit,Physical resources,-19075,-0.3,actual,omb-hist-fy2027
+2022,FY,400,Transportation,Physical resources,131024,2.09,actual,omb-hist-fy2027
+2022,FY,450,Community and Regional Development,Physical resources,69963,1.12,actual,omb-hist-fy2027
+2022,FY,500,"Education, Training, Employment, and Social Services",Human resources,677305,10.8,actual,omb-hist-fy2027
+2022,FY,550,Health,Human resources,914081,14.58,actual,omb-hist-fy2027
+2022,FY,570,Medicare,Human resources,755094,12.04,actual,omb-hist-fy2027
+2022,FY,600,Income Security,Human resources,866097,13.81,actual,omb-hist-fy2027
+2022,FY,650,Social Security,Human resources,1218663,19.43,actual,omb-hist-fy2027
+2022,FY,700,Veterans Benefits and Services,Human resources,274404,4.38,actual,omb-hist-fy2027
+2022,FY,750,Administration of Justice,Other functions,71323,1.14,actual,omb-hist-fy2027
+2022,FY,800,General Government,Other functions,133216,2.12,actual,omb-hist-fy2027
+2022,FY,900,Net Interest,Net interest,475887,7.59,actual,omb-hist-fy2027
+2022,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-234964,-3.75,actual,omb-hist-fy2027
+2023,FY,050,National Defense,National defense,820263,13.38,actual,omb-hist-fy2027
+2023,FY,150,International Affairs,Other functions,63055,1.03,actual,omb-hist-fy2027
+2023,FY,250,"General Science, Space, and Technology",Other functions,41276,0.67,actual,omb-hist-fy2027
+2023,FY,270,Energy,Physical resources,-406,-0.01,actual,omb-hist-fy2027
+2023,FY,300,Natural Resources and Environment,Physical resources,47387,0.77,actual,omb-hist-fy2027
+2023,FY,350,Agriculture,Other functions,33651,0.55,actual,omb-hist-fy2027
+2023,FY,370,Commerce and Housing Credit,Physical resources,100765,1.64,actual,omb-hist-fy2027
+2023,FY,400,Transportation,Physical resources,126417,2.06,actual,omb-hist-fy2027
+2023,FY,450,Community and Regional Development,Physical resources,86553,1.41,actual,omb-hist-fy2027
+2023,FY,500,"Education, Training, Employment, and Social Services",Human resources,-2189,-0.04,actual,omb-hist-fy2027
+2023,FY,550,Health,Human resources,888555,14.5,actual,omb-hist-fy2027
+2023,FY,570,Medicare,Human resources,847544,13.83,actual,omb-hist-fy2027
+2023,FY,600,Income Security,Human resources,774656,12.64,actual,omb-hist-fy2027
+2023,FY,650,Social Security,Human resources,1354317,22.1,actual,omb-hist-fy2027
+2023,FY,700,Veterans Benefits and Services,Human resources,301600,4.92,actual,omb-hist-fy2027
+2023,FY,750,Administration of Justice,Other functions,80432,1.31,actual,omb-hist-fy2027
+2023,FY,800,General Government,Other functions,38199,0.62,actual,omb-hist-fy2027
+2023,FY,900,Net Interest,Net interest,658267,10.74,actual,omb-hist-fy2027
+2023,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-131927,-2.15,actual,omb-hist-fy2027
+2024,FY,050,National Defense,National defense,873523,12.97,actual,omb-hist-fy2027
+2024,FY,150,International Affairs,Other functions,56396,0.84,actual,omb-hist-fy2027
+2024,FY,250,"General Science, Space, and Technology",Other functions,41476,0.62,actual,omb-hist-fy2027
+2024,FY,270,Energy,Physical resources,13571,0.2,actual,omb-hist-fy2027
+2024,FY,300,Natural Resources and Environment,Physical resources,58469,0.87,actual,omb-hist-fy2027
+2024,FY,350,Agriculture,Other functions,32841,0.49,actual,omb-hist-fy2027
+2024,FY,370,Commerce and Housing Credit,Physical resources,36032,0.53,actual,omb-hist-fy2027
+2024,FY,400,Transportation,Physical resources,136582,2.03,actual,omb-hist-fy2027
+2024,FY,450,Community and Regional Development,Physical resources,85215,1.27,actual,omb-hist-fy2027
+2024,FY,500,"Education, Training, Employment, and Social Services",Human resources,306370,4.55,actual,omb-hist-fy2027
+2024,FY,550,Health,Human resources,911290,13.53,actual,omb-hist-fy2027
+2024,FY,570,Medicare,Human resources,874133,12.98,actual,omb-hist-fy2027
+2024,FY,600,Income Security,Human resources,670548,9.96,actual,omb-hist-fy2027
+2024,FY,650,Social Security,Human resources,1460918,21.69,actual,omb-hist-fy2027
+2024,FY,700,Veterans Benefits and Services,Human resources,325645,4.83,actual,omb-hist-fy2027
+2024,FY,750,Administration of Justice,Other functions,83793,1.24,actual,omb-hist-fy2027
+2024,FY,800,General Government,Other functions,35316,0.52,actual,omb-hist-fy2027
+2024,FY,900,Net Interest,Net interest,879879,13.06,actual,omb-hist-fy2027
+2024,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-146736,-2.18,actual,omb-hist-fy2027
+2025,FY,050,National Defense,National defense,916140,13.07,actual,omb-hist-fy2027
+2025,FY,150,International Affairs,Other functions,45171,0.64,actual,omb-hist-fy2027
+2025,FY,250,"General Science, Space, and Technology",Other functions,41966,0.6,actual,omb-hist-fy2027
+2025,FY,270,Energy,Physical resources,20765,0.3,actual,omb-hist-fy2027
+2025,FY,300,Natural Resources and Environment,Physical resources,89834,1.28,actual,omb-hist-fy2027
+2025,FY,350,Agriculture,Other functions,47447,0.68,actual,omb-hist-fy2027
+2025,FY,370,Commerce and Housing Credit,Physical resources,-28131,-0.4,actual,omb-hist-fy2027
+2025,FY,400,Transportation,Physical resources,145320,2.07,actual,omb-hist-fy2027
+2025,FY,450,Community and Regional Development,Physical resources,82374,1.17,actual,omb-hist-fy2027
+2025,FY,500,"Education, Training, Employment, and Social Services",Human resources,72042,1.03,actual,omb-hist-fy2027
+2025,FY,550,Health,Human resources,978511,13.96,actual,omb-hist-fy2027
+2025,FY,570,Medicare,Human resources,996718,14.22,actual,omb-hist-fy2027
+2025,FY,600,Income Security,Human resources,701609,10.01,actual,omb-hist-fy2027
+2025,FY,650,Social Security,Human resources,1580673,22.55,actual,omb-hist-fy2027
+2025,FY,700,Veterans Benefits and Services,Human resources,377163,5.38,actual,omb-hist-fy2027
+2025,FY,750,Administration of Justice,Other functions,83146,1.19,actual,omb-hist-fy2027
+2025,FY,800,General Government,Other functions,40546,0.58,actual,omb-hist-fy2027
+2025,FY,900,Net Interest,Net interest,970065,13.84,actual,omb-hist-fy2027
+2025,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-150254,-2.14,actual,omb-hist-fy2027
+2026,FY,050,National Defense,National defense,965160,13.05,actual,treasury-mts-2026-09
+2026,FY,150,International Affairs,Other functions,48015,0.65,actual,treasury-mts-2026-09
+2026,FY,250,"General Science, Space, and Technology",Other functions,39877,0.54,actual,treasury-mts-2026-09
+2026,FY,270,Energy,Physical resources,20971,0.28,actual,treasury-mts-2026-09
+2026,FY,300,Natural Resources and Environment,Physical resources,57098,0.77,actual,treasury-mts-2026-09
+2026,FY,350,Agriculture,Other functions,52566,0.71,actual,treasury-mts-2026-09
+2026,FY,370,Commerce and Housing Credit,Physical resources,-15465,-0.21,actual,treasury-mts-2026-09
+2026,FY,400,Transportation,Physical resources,142864,1.93,actual,treasury-mts-2026-09
+2026,FY,450,Community and Regional Development,Physical resources,62430,0.84,actual,treasury-mts-2026-09
+2026,FY,500,"Education, Training, Employment, and Social Services",Human resources,107551,1.45,actual,treasury-mts-2026-09
+2026,FY,550,Health,Human resources,1025587,13.87,actual,treasury-mts-2026-09
+2026,FY,570,Medicare,Human resources,1072626,14.5,actual,treasury-mts-2026-09
+2026,FY,600,Income Security,Human resources,694224,9.39,actual,treasury-mts-2026-09
+2026,FY,650,Social Security,Human resources,1667097,22.54,actual,treasury-mts-2026-09
+2026,FY,700,Veterans Benefits and Services,Human resources,416204,5.63,actual,treasury-mts-2026-09
+2026,FY,750,Administration of Justice,Other functions,109915,1.49,actual,treasury-mts-2026-09
+2026,FY,800,General Government,Other functions,32343,0.44,actual,treasury-mts-2026-09
+2026,FY,900,Net Interest,Net interest,1051754,14.22,actual,treasury-mts-2026-09
+2026,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-155019,-2.1,actual,treasury-mts-2026-09
+2027,FY,050,National Defense,National defense,1205028,14.89,estimate,omb-hist-fy2027
+2027,FY,150,International Affairs,Other functions,62553,0.77,estimate,omb-hist-fy2027
+2027,FY,250,"General Science, Space, and Technology",Other functions,41860,0.52,estimate,omb-hist-fy2027
+2027,FY,270,Energy,Physical resources,32047,0.4,estimate,omb-hist-fy2027
+2027,FY,300,Natural Resources and Environment,Physical resources,70903,0.88,estimate,omb-hist-fy2027
+2027,FY,350,Agriculture,Other functions,51479,0.64,estimate,omb-hist-fy2027
+2027,FY,370,Commerce and Housing Credit,Physical resources,-20824,-0.26,estimate,omb-hist-fy2027
+2027,FY,400,Transportation,Physical resources,166475,2.06,estimate,omb-hist-fy2027
+2027,FY,450,Community and Regional Development,Physical resources,65453,0.81,estimate,omb-hist-fy2027
+2027,FY,500,"Education, Training, Employment, and Social Services",Human resources,156462,1.93,estimate,omb-hist-fy2027
+2027,FY,550,Health,Human resources,1032118,12.75,estimate,omb-hist-fy2027
+2027,FY,570,Medicare,Human resources,1200809,14.84,estimate,omb-hist-fy2027
+2027,FY,600,Income Security,Human resources,711569,8.79,estimate,omb-hist-fy2027
+2027,FY,650,Social Security,Human resources,1771096,21.88,estimate,omb-hist-fy2027
+2027,FY,700,Veterans Benefits and Services,Human resources,475447,5.87,estimate,omb-hist-fy2027
+2027,FY,750,Administration of Justice,Other functions,135389,1.67,estimate,omb-hist-fy2027
+2027,FY,800,General Government,Other functions,37269,0.46,estimate,omb-hist-fy2027
+2027,FY,900,Net Interest,Net interest,1065368,13.16,estimate,omb-hist-fy2027
+2027,FY,920,Allowances,Other functions,-7097,-0.09,estimate,omb-hist-fy2027
+2027,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-160544,-1.98,estimate,omb-hist-fy2027
+2028,FY,050,National Defense,National defense,1323199,15.67,estimate,omb-hist-fy2027
+2028,FY,150,International Affairs,Other functions,57221,0.68,estimate,omb-hist-fy2027
+2028,FY,250,"General Science, Space, and Technology",Other functions,36232,0.43,estimate,omb-hist-fy2027
+2028,FY,270,Energy,Physical resources,29631,0.35,estimate,omb-hist-fy2027
+2028,FY,300,Natural Resources and Environment,Physical resources,54695,0.65,estimate,omb-hist-fy2027
+2028,FY,350,Agriculture,Other functions,46526,0.55,estimate,omb-hist-fy2027
+2028,FY,370,Commerce and Housing Credit,Physical resources,-82388,-0.98,estimate,omb-hist-fy2027
+2028,FY,400,Transportation,Physical resources,175618,2.08,estimate,omb-hist-fy2027
+2028,FY,450,Community and Regional Development,Physical resources,53832,0.64,estimate,omb-hist-fy2027
+2028,FY,500,"Education, Training, Employment, and Social Services",Human resources,145281,1.72,estimate,omb-hist-fy2027
+2028,FY,550,Health,Human resources,1036983,12.28,estimate,omb-hist-fy2027
+2028,FY,570,Medicare,Human resources,1350466,15.99,estimate,omb-hist-fy2027
+2028,FY,600,Income Security,Human resources,722289,8.55,estimate,omb-hist-fy2027
+2028,FY,650,Social Security,Human resources,1864411,22.08,estimate,omb-hist-fy2027
+2028,FY,700,Veterans Benefits and Services,Human resources,545408,6.46,estimate,omb-hist-fy2027
+2028,FY,750,Administration of Justice,Other functions,130382,1.54,estimate,omb-hist-fy2027
+2028,FY,800,General Government,Other functions,26198,0.31,estimate,omb-hist-fy2027
+2028,FY,900,Net Interest,Net interest,1166961,13.82,estimate,omb-hist-fy2027
+2028,FY,920,Allowances,Other functions,-45691,-0.54,estimate,omb-hist-fy2027
+2028,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-191893,-2.27,estimate,omb-hist-fy2027
+2029,FY,050,National Defense,National defense,1341571,15.5,estimate,omb-hist-fy2027
+2029,FY,150,International Affairs,Other functions,57445,0.66,estimate,omb-hist-fy2027
+2029,FY,250,"General Science, Space, and Technology",Other functions,33462,0.39,estimate,omb-hist-fy2027
+2029,FY,270,Energy,Physical resources,26659,0.31,estimate,omb-hist-fy2027
+2029,FY,300,Natural Resources and Environment,Physical resources,50863,0.59,estimate,omb-hist-fy2027
+2029,FY,350,Agriculture,Other functions,43713,0.51,estimate,omb-hist-fy2027
+2029,FY,370,Commerce and Housing Credit,Physical resources,3735,0.04,estimate,omb-hist-fy2027
+2029,FY,400,Transportation,Physical resources,168833,1.95,estimate,omb-hist-fy2027
+2029,FY,450,Community and Regional Development,Physical resources,54100,0.63,estimate,omb-hist-fy2027
+2029,FY,500,"Education, Training, Employment, and Social Services",Human resources,138551,1.6,estimate,omb-hist-fy2027
+2029,FY,550,Health,Human resources,1077961,12.46,estimate,omb-hist-fy2027
+2029,FY,570,Medicare,Human resources,1316240,15.21,estimate,omb-hist-fy2027
+2029,FY,600,Income Security,Human resources,709841,8.2,estimate,omb-hist-fy2027
+2029,FY,650,Social Security,Human resources,1957302,22.62,estimate,omb-hist-fy2027
+2029,FY,700,Veterans Benefits and Services,Human resources,526720,6.09,estimate,omb-hist-fy2027
+2029,FY,750,Administration of Justice,Other functions,111059,1.28,estimate,omb-hist-fy2027
+2029,FY,800,General Government,Other functions,41133,0.48,estimate,omb-hist-fy2027
+2029,FY,900,Net Interest,Net interest,1234644,14.27,estimate,omb-hist-fy2027
+2029,FY,920,Allowances,Other functions,-71611,-0.83,estimate,omb-hist-fy2027
+2029,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-168998,-1.95,estimate,omb-hist-fy2027
+2030,FY,050,National Defense,National defense,1348793,14.99,estimate,omb-hist-fy2027
+2030,FY,150,International Affairs,Other functions,52522,0.58,estimate,omb-hist-fy2027
+2030,FY,250,"General Science, Space, and Technology",Other functions,31383,0.35,estimate,omb-hist-fy2027
+2030,FY,270,Energy,Physical resources,23231,0.26,estimate,omb-hist-fy2027
+2030,FY,300,Natural Resources and Environment,Physical resources,43452,0.48,estimate,omb-hist-fy2027
+2030,FY,350,Agriculture,Other functions,40354,0.45,estimate,omb-hist-fy2027
+2030,FY,370,Commerce and Housing Credit,Physical resources,4211,0.05,estimate,omb-hist-fy2027
+2030,FY,400,Transportation,Physical resources,157618,1.75,estimate,omb-hist-fy2027
+2030,FY,450,Community and Regional Development,Physical resources,45024,0.5,estimate,omb-hist-fy2027
+2030,FY,500,"Education, Training, Employment, and Social Services",Human resources,135243,1.5,estimate,omb-hist-fy2027
+2030,FY,550,Health,Human resources,1112624,12.37,estimate,omb-hist-fy2027
+2030,FY,570,Medicare,Human resources,1473374,16.38,estimate,omb-hist-fy2027
+2030,FY,600,Income Security,Human resources,729593,8.11,estimate,omb-hist-fy2027
+2030,FY,650,Social Security,Human resources,2052109,22.81,estimate,omb-hist-fy2027
+2030,FY,700,Veterans Benefits and Services,Human resources,575477,6.4,estimate,omb-hist-fy2027
+2030,FY,750,Administration of Justice,Other functions,100347,1.12,estimate,omb-hist-fy2027
+2030,FY,800,General Government,Other functions,32809,0.36,estimate,omb-hist-fy2027
+2030,FY,900,Net Interest,Net interest,1304508,14.5,estimate,omb-hist-fy2027
+2030,FY,920,Allowances,Other functions,-87632,-0.97,estimate,omb-hist-fy2027
+2030,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-178750,-1.99,estimate,omb-hist-fy2027
+2031,FY,050,National Defense,National defense,1369123,14.75,estimate,omb-hist-fy2027
+2031,FY,150,International Affairs,Other functions,50852,0.55,estimate,omb-hist-fy2027
+2031,FY,250,"General Science, Space, and Technology",Other functions,30099,0.32,estimate,omb-hist-fy2027
+2031,FY,270,Energy,Physical resources,21074,0.23,estimate,omb-hist-fy2027
+2031,FY,300,Natural Resources and Environment,Physical resources,38758,0.42,estimate,omb-hist-fy2027
+2031,FY,350,Agriculture,Other functions,39743,0.43,estimate,omb-hist-fy2027
+2031,FY,370,Commerce and Housing Credit,Physical resources,4536,0.05,estimate,omb-hist-fy2027
+2031,FY,400,Transportation,Physical resources,152268,1.64,estimate,omb-hist-fy2027
+2031,FY,450,Community and Regional Development,Physical resources,33332,0.36,estimate,omb-hist-fy2027
+2031,FY,500,"Education, Training, Employment, and Social Services",Human resources,133413,1.44,estimate,omb-hist-fy2027
+2031,FY,550,Health,Human resources,1143249,12.32,estimate,omb-hist-fy2027
+2031,FY,570,Medicare,Human resources,1573538,16.96,estimate,omb-hist-fy2027
+2031,FY,600,Income Security,Human resources,743752,8.01,estimate,omb-hist-fy2027
+2031,FY,650,Social Security,Human resources,2151475,23.18,estimate,omb-hist-fy2027
+2031,FY,700,Veterans Benefits and Services,Human resources,601792,6.48,estimate,omb-hist-fy2027
+2031,FY,750,Administration of Justice,Other functions,85645,0.92,estimate,omb-hist-fy2027
+2031,FY,800,General Government,Other functions,33508,0.36,estimate,omb-hist-fy2027
+2031,FY,900,Net Interest,Net interest,1363769,14.7,estimate,omb-hist-fy2027
+2031,FY,920,Allowances,Other functions,-101746,-1.1,estimate,omb-hist-fy2027
+2031,FY,950,Undistributed Offsetting Receipts,Undistributed offsetting receipts,-188401,-2.03,estimate,omb-hist-fy2027

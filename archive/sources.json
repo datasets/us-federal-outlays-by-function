@@ -1,0 +1,48 @@
+{
+  "retrieved": "2026-11-28",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "hist03z1_fy2027.xlsx",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist03z1_fy2027.xlsx",
+      "bytes": 40892,
+      "sha256": "47864b5078698919c3237038ad7296fb7aeb62f6942c3d8acccf98ad0a7122f7"
+    },
+    {
+      "name": "hist03z2_fy2027.xlsx",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist03z2_fy2027.xlsx",
+      "bytes": 60343,
+      "sha256": "78100f3efb1a6b08d675b24af173a57359e47dce103a2f1499d905a4bbba06ce"
+    },
+    {
+      "name": "hist_intro_fy2027.pdf",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist_intro_fy2027.pdf",
+      "bytes": 138111,
+      "sha256": "d6ec1a0b5a975d277b12f1e21f1425430f3d0cf4c851925e644ff728789a3a06"
+    },
+    {
+      "name": "omb-historical-tables-page.html",
+      "url": "https://www.whitehouse.gov/omb/budget/historical-tables/",
+      "bytes": 253016,
+      "sha256": "f61c6e9b24ca18261969d25d8dd0b517513b996158d7a75cf7be22cd08c4f0ce"
+    },
+    {
+      "name": "whitehouse-copyright.html",
+      "url": "https://www.whitehouse.gov/copyright/",
+      "bytes": 237322,
+      "sha256": "9a431de124fd2bbbf5e34b18f80dc4a473f07473d1baca6e1616a448f011d5f5"
+    },
+    {
+      "name": "mts-table9-september.json",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_calendar_month:eq:09&sort=record_date,src_line_nbr&page[size]=1000",
+      "bytes": 244625,
+      "sha256": "2ff2b47e64e51f3540e904583a948b6e679fc36e76edd8d4a6a9f980f696bbc7"
+    },
+    {
+      "name": "fiscaldata-api-documentation.html",
+      "url": "https://fiscaldata.treasury.gov/api-documentation/",
+      "bytes": 555581,
+      "sha256": "97aa7b0a4e244b98777333c6fd74d6bb1d7496494d50e2965e630af0b550faea"
+    }
+  ]
+}
