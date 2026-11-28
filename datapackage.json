@@ -61,7 +61,7 @@
         "fields": [
           { "name": "fiscal_year", "type": "integer", "description": "US federal fiscal year, named for the year it ends (see outlays-by-function)." },
           { "name": "period", "type": "string", "description": "FY for a full fiscal year; TQ for the July-September 1976 transition quarter." },
-          { "name": "superfunction", "type": "string", "description": "National defense, Human resources, Physical resources, Net interest, Other functions, Undistributed offsetting receipts, or Total, federal outlays (the sum of the others)." },
+          { "name": "superfunction", "type": "string", "description": "National defense, Human resources, Physical resources, Net interest, Other functions, Undistributed offsetting receipts, or Total, federal outlays. The total is OMB's published figure; the sum of the rounded components can differ from it by up to $2 million." },
           { "name": "outlays_million_usd", "type": "integer", "description": "Outlays, millions of nominal US dollars, as published in OMB Historical Table 3.1." },
           { "name": "share_of_outlays_pct", "type": "number", "description": "Percentage of total federal outlays, as published by OMB (1 decimal)." },
           { "name": "share_of_gdp_pct", "type": "number", "description": "Percentage of gross domestic product (fiscal-year GDP), as published by OMB (1 decimal). OMB prints * for 0.05 percent or less; written here as 0." },

@@ -39,7 +39,7 @@ Output:
 }
 ```
 
-Other README numbers: `node scripts/build.mjs` prints the OMB-vs-Treasury reconciliation (FY2015-2025; all defense and net interest gaps under 0.5% except FY2018 defense, -5.0%), the periods where OMB's functions do not sum exactly to its total (largest gap 3, in millions), and "1400 values matched Table 3.2".
+Other README numbers: `node scripts/build.mjs` prints the OMB-vs-Treasury reconciliation (FY2015-2025; all defense and net interest gaps under 0.5% except FY2018 defense, -5.0%), the periods where OMB's functions do not sum exactly to its total (largest gap 3, in millions), and "1400 values matched Table 3.2" (1,331 numeric amounts and 69 missing-value positions, FY1962–2031 and the 1976 transition quarter, excluding FY2026).
 
 Things to check:
 
