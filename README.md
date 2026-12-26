@@ -6,10 +6,6 @@ In fiscal year 2026 the US federal government spent more on net interest than on
 
 This is recent. In OMB's actuals from 1940 onwards, net interest first exceeded defense in fiscal 2024, by $6.4 billion ($879.9 billion against $873.5 billion), and the gap widened to $53.9 billion in 2025. As recently as 2021 defense was more than twice as large ($753.9 billion against $352.3 billion). OMB's FY2027 Budget estimates put defense back ahead throughout FY2027–2031, at $1,205.0 billion against $1,065.4 billion of interest; those are projections, not actuals.
 
-## Stories from this data
-
-- [Did America once spend more on children than on the old?](https://datahub.io/blog/federal-spending-by-age): A chart seen 300,000 times says it did, in 1965.
-
 ## Data
 
 `data/outlays-by-function.csv`: one row per fiscal year and budget function, FY1940 to FY2031, plus the 1976 transition quarter (1,744 rows).
