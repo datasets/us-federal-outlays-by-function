@@ -218,7 +218,8 @@
               ]
             },
             "legend": {
-              "orient": "top-left"
+              "orient": "top-left",
+              "labelLimit": 260
             }
           },
           "tooltip": [
